@@ -52,7 +52,7 @@ A curated list of [awesome](https://github.com/topics/awesome) mpv resources.
 ## Cross-platform
 
 * [SMPlayer](https://github.com/smplayer-dev/smplayer) ⭐ 1,089 | 🐛 91 | 🌐 C++ | 📅 2026-11-26 - Based on C++/QT.
-* [ImPlay](https://github.com/tsl0922/ImPlay) ⭐ 794 | 🐛 24 | 🌐 C++ | 📅 2026-02-23 - Based on C++/imgui.
+* [ImPlay](https://github.com/tsl0922/ImPlay) ⭐ 793 | 🐛 24 | 🌐 C++ | 📅 2026-02-23 - Based on C++/imgui.
 * [MoonPlayer](https://github.com/coslyk/moonplayer) ⭐ 687 | 🐛 43 | 🌐 C++ | 📅 2024-09-03 - Based on C++/QT/QML.
 * [Baka-MPlayer](https://github.com/u8sand/Baka-MPlayer) ⭐ 472 | 🐛 94 | 🌐 C++ | 📅 2026-06-21 - Unmaintained, based on C++/QT.
 * [movie-monad](https://github.com/lettier/movie-monad) ⭐ 435 | 🐛 11 | 🌐 Haskell | 📅 2020-03-07 - Unmaintained, based on Haskell/GTK.
@@ -61,9 +61,9 @@ A curated list of [awesome](https://github.com/topics/awesome) mpv resources.
 
 ## Windows
 
-* [mpv.net](https://github.com/mpvnet-player/mpv.net) ⭐ 5,586 | 🐛 155 | 🌐 C# | 📅 2026-02-09 - Based on C#/WinForms/WPF.
+* [mpv.net](https://github.com/mpvnet-player/mpv.net) ⭐ 5,588 | 🐛 155 | 🌐 C# | 📅 2026-02-09 - Based on C#/WinForms/WPF.
 * [MPV-EASY Player](https://github.com/422658476/MPV-EASY-Player) ⭐ 1,458 | 🐛 2 | 🌐 Lua | 📅 2026-11-11
-* [mpc-qt](https://github.com/mpc-qt/mpc-qt) ⭐ 1,165 | 🐛 115 | 🌐 C++ | 📅 2026-11-27 - Based on C++/QT.
+* [mpc-qt](https://github.com/mpc-qt/mpc-qt) ⭐ 1,165 | 🐛 120 | 🌐 C++ | 📅 2026-11-27 - Based on C++/QT.
 * [mpv-hero](https://github.com/stax76/mpv-hero) ⭐ 139 | 🐛 8 | 🌐 Lua | 📅 2025-11-26 - mpv extended with GUI scripts and GUI tools.
 * [MMP: Minimalist Media Player](https://github.com/BazzaCuda/MinimalistMediaPlayerX) ⭐ 56 | 🐛 2 | 🌐 Pascal | 📅 2026-11-19 - Player/Manager/Editor for audio and video, and Viewer/Manager for images/thumbnails; maintained, based on 64-bit Delphi Pascal. Official [wiki](https://minimalistmediaplayer.com).
 
@@ -83,13 +83,13 @@ A curated list of [awesome](https://github.com/topics/awesome) mpv resources.
 
 ## Android
 
-* [android](https://github.com/mpv-android/mpv-android) ⭐ 3,734 | 🐛 171 | 🌐 Kotlin | 📅 2026-11-24 - Player for Android, based on Kotlin.
-* [Kt](https://github.com/abdallahmehiz/mpvKt) ⭐ 1,327 | 🐛 158 | 🌐 Kotlin | 📅 2026-11-22 - Player for Android, based on Kotlin.
+* [android](https://github.com/mpv-android/mpv-android) ⭐ 3,737 | 🐛 172 | 🌐 Kotlin | 📅 2026-11-24 - Player for Android, based on Kotlin.
+* [Kt](https://github.com/abdallahmehiz/mpvKt) ⭐ 1,325 | 🐛 157 | 🌐 Kotlin | 📅 2026-11-22 - Player for Android, based on Kotlin.
 
 # Installation/Download
 
-* [shinchiro GitHub](https://github.com/shinchiro/mpv-winbuild-cmake) ⭐ 1,917 | 🐛 71 | 🌐 CMake | 📅 2026-11-11 - Daily Windows builds of mpv and libmpv. This is the most popular choice on Windows.
-* [zhongfly](https://github.com/zhongfly/mpv-winbuild) ⭐ 993 | 🐛 0 | 🌐 Shell | 📅 2026-11-27 - Windows builds of mpv and libmpv. This choice is very similar to `shinchiro GitHub`, so it's also a recommendation.
+* [shinchiro GitHub](https://github.com/shinchiro/mpv-winbuild-cmake) ⭐ 1,919 | 🐛 72 | 🌐 CMake | 📅 2026-11-11 - Daily Windows builds of mpv and libmpv. This is the most popular choice on Windows.
+* [zhongfly](https://github.com/zhongfly/mpv-winbuild) ⭐ 993 | 🐛 0 | 🌐 Shell | 📅 2026-11-28 - Windows builds of mpv and libmpv. This choice is very similar to `shinchiro GitHub`, so it's also a recommendation.
 * [mpsm](https://github.com/mpv-easy/mpv-easy/tree/main/mpv-mpsm) ⭐ 147 | 🐛 78 | 🌐 TypeScript | 📅 2026-09-29 - mpsm is a mpv script manager, you can install scripts provided by [mpsm-scripts](https://github.com/mpv-easy/mpsm-scripts) ⭐ 25 | 🐛 0 | 🌐 Lua | 📅 2026-09-23, or install any script with added [meta info](https://github.com/mpv-easy/mpsm-scripts?tab=readme-ov-file#meta-info) ⭐ 25 | 🐛 0 | 🌐 Lua | 📅 2026-09-23 via url.
 * [mitzsch](https://github.com/mitzsch/mpv-winbuild) ⭐ 29 | 🐛 0 | 🌐 Shell | 📅 2026-11-22 - Windows builds of mpv and libmpv.
 * [Andarwinux](https://github.com/Andarwinux/mpv-winbuild) ⭐ 24 | 🐛 3 | 🌐 Shell | 📅 2026-11-25 - Daily Windows builds of mpv and libmpv including ARM64 architecture.
@@ -99,7 +99,7 @@ A curated list of [awesome](https://github.com/topics/awesome) mpv resources.
 # Documentation
 
 * [Manual](https://mpv.io/manual/stable/)
-* [Wiki](https://github.com/mpv-player/mpv/wiki) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26
+* [Wiki](https://github.com/mpv-player/mpv/wiki) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28
 * [How to Use MPV on Windows](https://www.makeuseof.com/how-to-use-mpv-on-windows)
 * [mpv: The Best Video Player for Language Learning](https://www.youtube.com/watch?v=bbg6ztWecbU)
 * <https://wiki.archlinux.org/title/mpv>
@@ -107,35 +107,35 @@ A curated list of [awesome](https://github.com/topics/awesome) mpv resources.
 
 # Support
 
-* <https://github.com/mpv-player/mpv/issues> ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26
-* <https://github.com/mpv-player/mpv/discussions> ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26
+* <https://github.com/mpv-player/mpv/issues> ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28
+* <https://github.com/mpv-player/mpv/discussions> ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28
 * <https://mpv.io/community/>
 * <https://www.reddit.com/r/mpv>
 
 # User Script
 
 The most complete/up-to-date list of user scripts can be found
-in the [wiki](https://github.com/mpv-player/mpv/wiki/User-Scripts) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26,
+in the [wiki](https://github.com/mpv-player/mpv/wiki/User-Scripts) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28,
 the advantage of the following list is that everything is categorized
 into popular sections, like Subtitles etc.
 
 ## Menu
 
-* [select](https://github.com/mpv-player/mpv/blob/master/player/lua/select.lua) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 - Menu script built into mpv.
+* [select](https://github.com/mpv-player/mpv/blob/master/player/lua/select.lua) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 - Menu script built into mpv.
 * [uosc](https://github.com/tomasklaen/uosc) ⭐ 3,536 | 🐛 33 | 🌐 Lua | 📅 2026-11-27 - Popular OSC with menu.
-* [command\_palette](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Searchable menu for
+* [command\_palette](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Searchable menu for
   bindings, playlist, chapters, profiles, all tracks, audio tracks, video tracks,
   subtitle tracks, secondary subtitle tracks, subtitle lines, commands, properties,
   options, audio devices, Blu-ray titles, stream quality, aspect ratio, recent files.
-* [search-menu](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Searchable and configurable menu to quickly find key bindings, commands, properties, audio/subtitle tracks and playlist entries.
-* [osm](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Configurable on screen menu to run custom commands.
-* [menu-plugin](https://github.com/tsl0922/mpv-menu-plugin) ⭐ 207 | 🐛 11 | 🌐 C | 📅 2025-01-15 - Win32 context menu, file dialog, clipboard support for mpv on Windows.
-* [dyn\_menu](https://github.com/tsl0922/mpv-menu-plugin/blob/main/src/lua/dyn_menu.lua) ⭐ 207 | 🐛 11 | 🌐 C | 📅 2025-01-15 - Context Menu with support for defining the context menu in input.conf.
+* [search-menu](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Searchable and configurable menu to quickly find key bindings, commands, properties, audio/subtitle tracks and playlist entries.
+* [osm](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Configurable on screen menu to run custom commands.
+* [menu-plugin](https://github.com/tsl0922/mpv-menu-plugin) ⭐ 208 | 🐛 11 | 🌐 C | 📅 2025-01-15 - Win32 context menu, file dialog, clipboard support for mpv on Windows.
+* [dyn\_menu](https://github.com/tsl0922/mpv-menu-plugin/blob/main/src/lua/dyn_menu.lua) ⭐ 208 | 🐛 11 | 🌐 C | 📅 2025-01-15 - Context Menu with support for defining the context menu in input.conf.
 * [mpvc-tui](https://github.com/gmt4/mpvc) ⭐ 161 | 🐛 0 | 🌐 Shell | 📅 2026-11-27 - Command-line and TUI for mpv.
-* [M-x](https://github.com/Seme4eg/mpv-scripts/tree/master#m-x) ⭐ 73 | 🐛 2 | 🌐 Lua | 📅 2026-02-24 - Searchable and configurable menu to quickly find key bindings and commands.
+* [M-x](https://github.com/Seme4eg/mpv-scripts/tree/master#m-x) ⭐ 74 | 🐛 2 | 🌐 Lua | 📅 2026-02-24 - Searchable and configurable menu to quickly find key bindings and commands.
 * [search-page](https://github.com/CogentRedTester/mpv-search-page) ⭐ 56 | 🐛 7 | 🌐 Lua | 📅 2023-01-16 - Searchable and configurable menu to quickly find key bindings, commands, options and properties.
 * [menu](https://github.com/jonniek/mpv-menu) ⭐ 55 | 🐛 3 | 🌐 Lua | 📅 2020-05-09 - Configurable on screen menu to run custom commands.
-* [menu](https://github.com/nezumisama/mpvmenu) ⭐ 34 | 🐛 1 | 🌐 Python | 📅 2018-10-23 - Configurable on screen context-menu.
+* [menu](https://github.com/nezumisama/mpvmenu) ⭐ 35 | 🐛 1 | 🌐 Python | 📅 2018-10-23 - Configurable on screen context-menu.
 * [mdmenu](https://codeberg.org/NRK/mpv-toolbox/src/branch/master/mdmenu) - Use dmenu (Linux launcher) for selecting audio/subtitle/chapters etc.
 * [Tcl/Tk context-menu](https://gist.github.com/avih/bee746200b5712220b8bd2f230e535de) - Configurable context-menu based on Tcl/Tk (cross-platform).
 * [contextmenu](https://gitlab.com/carmanaught/mpvcontextmenu) - Comprehensive context-menu forked from [Tcl/Tk context menu](https://gist.github.com/avih/bee746200b5712220b8bd2f230e535de).
@@ -144,11 +144,11 @@ into popular sections, like Subtitles etc.
 
 ## Playback
 
-* [betterchapters](https://gist.github.com/Hakkin/4f978a5c87c31f7fe3ae) ([update](https://github.com/mpv-player/mpv/issues/4738#issuecomment-321298846) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26) - Loads the next or previous playlist entry if there are no more chapters in the seek direction.
-* [autoload](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autoload.lua) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 - Automatically load playlist entries before and after the currently playing file, by scanning the directory. **Obsolete:** mpv now has a native `--autocreate-playlist` option.
-* [print-playlist](https://git.sr.ht/~jagrg/dotfiles/tree/master/item/common/.config/mpv/scripts/print-playlist.lua) - Cleans [the playlist formatting](https://github.com/mpv-player/mpv/issues/5868#issue-327675880) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 on the terminal.
+* [betterchapters](https://gist.github.com/Hakkin/4f978a5c87c31f7fe3ae) ([update](https://github.com/mpv-player/mpv/issues/4738#issuecomment-321298846) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28) - Loads the next or previous playlist entry if there are no more chapters in the seek direction.
+* [autoload](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autoload.lua) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 - Automatically load playlist entries before and after the currently playing file, by scanning the directory. **Obsolete:** mpv now has a native `--autocreate-playlist` option.
+* [print-playlist](https://git.sr.ht/~jagrg/dotfiles/tree/master/item/common/.config/mpv/scripts/print-playlist.lua) - Cleans [the playlist formatting](https://github.com/mpv-player/mpv/issues/5868#issue-327675880) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 on the terminal.
 * [playlistnoplayback](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/playlistnoplayback.lua) ⭐ 1,458 | 🐛 2 | 🌐 Lua | 📅 2026-11-11 - If you enable the save play history and progress function, this lua script can solve the problem of automatically jumping to the previous playback progress when playing the next file when playing the playlist, that is, let the playlist always play the next file from the beginning every time. the limitations of this script, please see the comments section in the content.
-* [pause-indicator-lite](https://github.com/Samillion/ModernZ/tree/main/extras/pause-indicator-lite) ⭐ 1,386 | 🐛 30 | 🌐 Lua | 📅 2026-06-04 - A simple script that displays an indicator on pause, with options to adjust icon, color, height, width, opacity and whether to toggle pause with a keybind or not.
+* [pause-indicator-lite](https://github.com/Samillion/ModernZ/tree/main/extras/pause-indicator-lite) ⭐ 1,387 | 🐛 30 | 🌐 Lua | 📅 2026-06-04 - A simple script that displays an indicator on pause, with options to adjust icon, color, height, width, opacity and whether to toggle pause with a keybind or not.
 * [UndoRedo](https://github.com/Eisa01/mpv-scripts#undoredo) ⭐ 849 | 🐛 56 | 🌐 Lua | 📅 2025-06-21 - Undo and Redo feature for mpv. If you seek/jump to a different time in the video, press undo \[ctrl]+\[z] to linearly undo the seeks/jumps in the video, and press redo \[ctrl]+\[y] to linearly return to previous undo positions. More details in the link above.
 * [SimpleBookmark-1.0](https://github.com/Eisa01/mpv-scripts#simplebookmark) ⭐ 849 | 🐛 56 | 🌐 Lua | 📅 2025-06-21 - Bookmark with a \[ctrl]+\[b], then list and access your bookmarks with \[b]. Assign your favorites to a keybind then access your favorites with that same keybind. Much more explained in the link above.
 * [SimpleHistory-1.0](https://github.com/Eisa01/mpv-scripts#simplehistory) ⭐ 849 | 🐛 56 | 🌐 Lua | 📅 2025-06-21 - Powerful history features that logs videos that you opened into a log file along with the time you have reached on each video. Select, filter, and search from your history list, Optional resume by \[ctrl]+\[r] for all videos you have played. Much more explained in the link above.
@@ -157,13 +157,13 @@ into popular sections, like Subtitles etc.
 * [playlist-manager](https://github.com/jonniek/mpv-playlistmanager) ⭐ 710 | 🐛 12 | 🌐 Lua | 📅 2026-03-16 - Create and manage playlists.
 * [seek-to](https://github.com/occivink/mpv-scripts#seek-tolua) ⭐ 494 | 🐛 43 | 🌐 Lua | 📅 2025-11-01 - Seek to an absolute timestamp specified via keyboard input.
 * [playlist-view](https://github.com/occivink/mpv-gallery-view) ⭐ 258 | 🐛 27 | 🌐 Lua | 📅 2024-09-27 - Display and navigate the playlist in a grid view of thumbnails.
-* [history](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Writes date, time, playtime and filename to a log file: `10.09.2022 19:50  3 D:\Samples\Big Buck Bunny.mkv`
-* [misc](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - When seeking display position and duration like so: 70:00 / 80:00
-* [misc](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Navigate in playlist to next/previous/first/last file.
-* [misc](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Jump to a random position in the playlist.
-* [misc](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Load or append files/URLs from clipboard.
-* [misc](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Cycle audio and subtitle tracks, include only languages you know.
-* [misc](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Show detailed media info on screen.
+* [history](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Writes date, time, playtime and filename to a log file: `10.09.2022 19:50  3 D:\Samples\Big Buck Bunny.mkv`
+* [misc](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - When seeking display position and duration like so: 70:00 / 80:00
+* [misc](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Navigate in playlist to next/previous/first/last file.
+* [misc](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Jump to a random position in the playlist.
+* [misc](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Load or append files/URLs from clipboard.
+* [misc](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Cycle audio and subtitle tracks, include only languages you know.
+* [misc](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Show detailed media info on screen.
 * [stats](https://github.com/Argon-/mpv-stats/) ⭐ 209 | 🐛 1 | 🌐 Lua | 📅 2018-12-09 - Display some statistics about the currently played file on-screen.
 * [censor](https://github.com/zenyd/mpv-scripts) ⭐ 194 | 🐛 1 | 🌐 Lua | 📅 2025-12-07 - Skip over parts of videos you don't want (others) to view
 * [speed-transition](https://github.com/zenyd/mpv-scripts) ⭐ 194 | 🐛 1 | 🌐 Lua | 📅 2025-12-07 - Increases playback speed if a subtitle will not be displayed soon. Resumes normal speed just before the subtitle shows up.
@@ -180,7 +180,7 @@ into popular sections, like Subtitles etc.
 * [recent](https://github.com/hacel/recent) ⭐ 84 | 🐛 6 | 🌐 Lua | 📅 2024-10-14 - Recently (history) played menu.
 * [skipsilence](https://github.com/ferreum/mpv-skipsilence) ⭐ 78 | 🐛 2 | 🌐 Lua | 📅 2025-09-06 - Increase playback speed during quiet parts of the file.
 * [skipchapters](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/scripts/avail/skipchapters.lua) ⚠️ Archived - Automatically skip chapters matching a given list of regular expressions (eg. "OP" or "Opening").
-* [chapters-menu](https://github.com/Seme4eg/mpv-scripts/tree/master#chapters-menu) ⭐ 73 | 🐛 2 | 🌐 Lua | 📅 2026-02-24 - List all chapters of current video, search and choose any.
+* [chapters-menu](https://github.com/Seme4eg/mpv-scripts/tree/master#chapters-menu) ⭐ 74 | 🐛 2 | 🌐 Lua | 📅 2026-02-24 - List all chapters of current video, search and choose any.
 * [reload](https://github.com/dya-tel/mpv-scripts) ⭐ 72 | 🐛 2 | 🌐 Lua | 📅 2024-07-31 - Sometimes you have unstable internet connection, or YouTube server dies, or your computer was sleeping for too long, or whatever. The thing is: you were watching something, you lost the connection, MPV doesn't want to play it further, you don't want to find the video again and then seek it to the moment you were watching.
 * [skiptosilence detuur](https://github.com/detuur/mpv-scripts) ⭐ 67 | 🐛 6 | 🌐 Lua | 📅 2023-08-27 - Skips to the next silence in the file.
 * [evafast](https://github.com/po5/evafast) ⭐ 60 | 🐛 13 | 🌐 Lua | 📅 2024-02-09 - Fast-forwarding and seeking on a single key, with quality of life features like slowing down a bit when subtitles are shown.
@@ -195,15 +195,15 @@ into popular sections, like Subtitles etc.
 * [lilskippa](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/lilskippa.lua) ⭐ 48 | 🐛 4 | 🌐 C | 📅 2026-04-02 - Skip to black, skip to silence, skip to scene change.
 * [bookmarker](https://github.com/nimatrueway/mpv-bookmark-lua-script) ⚠️ Archived - Bookmark your favorite time on media files
 * [fastforward](https://github.com/jgreco/mpv-scripts/blob/master/fastforward.lua) ⭐ 47 | 🐛 3 | 🌐 Lua | 📅 2019-10-10 - Instead of skipping forward in media files, speed up the playback for a few seconds.  Playback speed decays back to 1x after a few seconds.  Tap rapidly or hold down to go faster.
+* [chapters](https://github.com/zxhzxhz/mpv-chapters) ⭐ 44 | 🐛 3 | 🌐 JavaScript | 📅 2021-08-08 - Display chapters and allow you to jump to them with a mouse click. ([Preview](https://i.imgur.com/f7WtKYN.png))
 * [interactive-video](https://github.com/mosquito-byte/mpv-interactive-video) ⭐ 44 | 🐛 3 | 🌐 Lua | 📅 2019-09-20 - Script for watching interactive videos (such as Netflix's *Black Mirror: Bandersnatch*).
-* [chapters](https://github.com/zxhzxhz/mpv-chapters) ⭐ 43 | 🐛 3 | 🌐 JavaScript | 📅 2021-08-08 - Display chapters and allow you to jump to them with a mouse click. ([Preview](https://i.imgur.com/f7WtKYN.png))
 * [autoloop](https://github.com/zc62/mpv-scripts/blob/master/autoloop.lua) ⭐ 43 | 🐛 0 | 🌐 Lua | 📅 2020-08-28 - Automatically loops files that are under a given duration (default 5 seconds).
 * [total\_playtime](https://github.com/oltodosel/mpv-scripts/blob/master/total_playtime.lua) ⭐ 35 | 🐛 0 | 🌐 Lua | 📅 2024-11-03 - Shows total playtime of current playlist.
 * [speed - adjusted timings](https://github.com/oltodosel/mpv-scripts#speed_osd3lua) ⭐ 35 | 🐛 0 | 🌐 Lua | 📅 2024-11-03 - Recalculates osd-msg3 timecodes with speed != 1
 * [speed](https://github.com/oltodosel/mpv-scripts#speedlua) ⭐ 35 | 🐛 0 | 🌐 Lua | 📅 2024-11-03 - Changing speed based on regex of filename/path.
 * [permanent-pause-indicator](https://github.com/oltodosel/mpv-scripts#pause-indicatorlua) ⭐ 35 | 🐛 0 | 🌐 Lua | 📅 2024-11-03 - Displays a permanent indicator in the middle of the screen while mpv is paused. [Preview](https://github.com/oltodosel/mpv-scripts/raw/master/pause-indicator.jpg) ⭐ 35 | 🐛 0 | 🌐 Lua | 📅 2024-11-03
 * [List chapters](https://github.com/oltodosel/mpv-scripts#show_chapterslua) ⭐ 35 | 🐛 0 | 🌐 Lua | 📅 2024-11-03 - Shows chapters and their time at the bottom left corner. [example](https://github.com/oltodosel/mpv-scripts/raw/master/show_chapters.jpeg) ⭐ 35 | 🐛 0 | 🌐 Lua | 📅 2024-11-03
-* [guess-media-title](https://github.com/zenwarr/mpv-config/blob/master/scripts/guess-media-title.lua) ⭐ 34 | 🐛 3 | 🌐 Lua | 📅 2025-11-16 - Uses [guessit](https://github.com/guessit-io/guessit) ⭐ 952 | 🐛 14 | 🌐 Python | 📅 2026-11-24 to detect a media title by filename and set `force-media-title` variable. Useful for getting cleaner screenshot file names.
+* [guess-media-title](https://github.com/zenwarr/mpv-config/blob/master/scripts/guess-media-title.lua) ⭐ 34 | 🐛 3 | 🌐 Lua | 📅 2025-11-16 - Uses [guessit](https://github.com/guessit-io/guessit) ⭐ 951 | 🐛 15 | 🌐 Python | 📅 2026-11-24 to detect a media title by filename and set `force-media-title` variable. Useful for getting cleaner screenshot file names.
 * [autochapters](https://github.com/po5/mpv-auto-chapters) ⭐ 30 | 🐛 0 | 🌐 Lua | 📅 2025-12-27 - Automatically finds chapters for your anime files.
 * [tree-profiles](https://github.com/fbriere/mpv-scripts/blob/master/scripts/tree-profiles.lua) ⭐ 30 | 🐛 2 | 🌐 Lua | 📅 2022-02-16 - Automatically apply profiles to certain directories or files.
 * [trakt](https://github.com/LiTO773/trakt-mpv) ⚠️ Archived - Connects trakt.tv with mpv and automatically scrobbles movies/shows.
@@ -254,9 +254,9 @@ into popular sections, like Subtitles etc.
 
 ## File
 
-* [file-browser](https://github.com/CogentRedTester/mpv-file-browser) ⭐ 334 | 🐛 3 | 🌐 Lua | 📅 2026-10-22 - On screen file browser.
-* [delete-current-file](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Moves the current file instantly to the recycle bin.
-* [file-rating](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Writes a star rating to the filename of the current file.
+* [file-browser](https://github.com/CogentRedTester/mpv-file-browser) ⭐ 335 | 🐛 3 | 🌐 Lua | 📅 2026-10-22 - On screen file browser.
+* [delete-current-file](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Moves the current file instantly to the recycle bin.
+* [file-rating](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Writes a star rating to the filename of the current file.
 * [delete-file](https://github.com/zenyd/mpv-scripts) ⭐ 194 | 🐛 1 | 🌐 Lua | 📅 2025-12-07 - Delete files being played.
 * [filenavigator](https://github.com/jonniek/mpv-filenavigator) ⭐ 79 | 🐛 10 | 🌐 Lua | 📅 2024-11-03 - Navigate and open local files.
 * [fuzzydir](https://github.com/sibwaf/mpv-scripts) ⭐ 72 | 🐛 2 | 🌐 Lua | 📅 2024-07-31 - Allows using wildcards for `sub-file-paths` and `audio-file-paths`.
@@ -282,27 +282,27 @@ into popular sections, like Subtitles etc.
 
 * [osc-style](https://github.com/422658476/MPV-EASY-Player/tree/master/mpv-easy-data/osc-style) ⭐ 1,458 | 🐛 2 | 🌐 Lua | 📅 2026-11-11 - Change the mpv OSC to a more beautiful and practical look, which is the osc theme feature, a variety of styles to choose from,this is a [tutorial and a preview](https://github.com/422658476/MPV-EASY-Player#%E7%9C%8B%E5%88%B0%E4%B8%8A%E9%9D%A2%E5%9B%BE%E4%B8%8A%E8%BF%99%E4%BA%9Bosc%E6%A0%B7%E5%BC%8F%E4%BA%86%E5%90%97%E5%AE%83%E4%BB%AC%E4%B8%8D%E4%BB%85%E5%8F%AF%E4%BB%A5%E5%AD%98%E5%9C%A8%E4%BA%8Empv-easy-player%E4%B8%AD%E4%BD%A0%E4%BD%BF%E7%94%A8%E7%9A%84mpv%E7%9A%84osc%E4%B9%9F%E5%8F%AF%E4%BB%A5%E5%8F%98%E6%88%90%E8%BF%99%E6%A0%B7) ⭐ 1,458 | 🐛 2 | 🌐 Lua | 📅 2026-11-11.
 
-* [ModernZ](https://github.com/Samillion/ModernZ) ⭐ 1,386 | 🐛 30 | 🌐 Lua | 📅 2026-06-04 - A fork of ModernX designed to enhance functionality by adding more features, all while preserving the core standards of mpv's OSC.
+* [ModernZ](https://github.com/Samillion/ModernZ) ⭐ 1,387 | 🐛 30 | 🌐 Lua | 📅 2026-06-04 - A fork of ModernX designed to enhance functionality by adding more features, all while preserving the core standards of mpv's OSC.
 
-* [ModernX cyl0](https://github.com/cyl0/ModernX) ⭐ 774 | 🐛 20 | 🌐 Lua | 📅 2026-02-04 - Modern OSC replacement.
+* [ModernX cyl0](https://github.com/cyl0/ModernX) ⭐ 775 | 🐛 20 | 🌐 Lua | 📅 2026-02-04 - Modern OSC replacement.
 
 * [thumbnail\_script](https://github.com/TheAMM/mpv_thumbnail_script) ⭐ 714 | 🐛 57 | 🌐 Lua | 📅 2023-08-07 - Shows preview thumbnails in the seekbar.
 
-* [osc-modern](https://github.com/maoiscat/mpv-osc-modern) ⭐ 433 | 🐛 15 | 🌐 Lua | 📅 2024-04-20 - Modern OSC replacement.
+* [osc-modern](https://github.com/maoiscat/mpv-osc-modern) ⭐ 435 | 🐛 15 | 🌐 Lua | 📅 2024-04-20 - Modern OSC replacement.
 
 * [thumbnail\_script](https://github.com/marzzzello/mpv_thumbnail_script) ⭐ 319 | 🐛 31 | 🌐 Lua | 📅 2024-07-01 - Shows preview thumbnails in the seekbar.
 
-* [ModernX zydezu](https://github.com/zydezu/ModernX) ⭐ 307 | 🐛 4 | 🌐 Lua | 📅 2026-10-25 - A fork of ModernX with many additional features and customization.
+* [ModernX zydezu](https://github.com/zydezu/ModernX) ⭐ 308 | 🐛 4 | 🌐 Lua | 📅 2026-10-25 - A fork of ModernX with many additional features and customization.
 
-* [tethys](https://github.com/Zren/mpv-osc-tethys) ⭐ 218 | 🐛 20 | 🌐 Lua | 📅 2024-04-30 - OSC replacement with seekbar thumbnail preview.
+* [tethys](https://github.com/Zren/mpv-osc-tethys) ⭐ 219 | 🐛 20 | 🌐 Lua | 📅 2024-04-30 - OSC replacement with seekbar thumbnail preview.
 
-* [progressbar](https://github.com/torque/mpv-progressbar) ⭐ 170 | 🐛 10 | 🌐 MoonScript | 📅 2025-03-05 - A minimalistic OSC replacement. It provides a small, unintrusive progress bar that persists at the bottom of the video window.
+* [progressbar](https://github.com/torque/mpv-progressbar) ⭐ 171 | 🐛 10 | 🌐 MoonScript | 📅 2025-03-05 - A minimalistic OSC replacement. It provides a small, unintrusive progress bar that persists at the bottom of the video window.
 
 * [modern-x-compact](https://github.com/1-minute-to-midnight/mpv-modern-x-compact) ⭐ 99 | 🐛 5 | 🌐 Lua | 📅 2024-08-10 - Compact version of modern-x.
 
-* [osc-modern-f](https://github.com/FinnRaze/mpv-osc-modern-f) ⭐ 87 | 🐛 2 | 🌐 Lua | 📅 2024-09-17 - OSC script forked from [mpv-osc-modern](https://github.com/maoiscat/mpv-osc-modern) ⭐ 433 | 🐛 15 | 🌐 Lua | 📅 2024-04-20.
+* [osc-modern-f](https://github.com/FinnRaze/mpv-osc-modern-f) ⭐ 87 | 🐛 2 | 🌐 Lua | 📅 2024-09-17 - OSC script forked from [mpv-osc-modern](https://github.com/maoiscat/mpv-osc-modern) ⭐ 435 | 🐛 15 | 🌐 Lua | 📅 2024-04-20.
 
-* [oscc](https://github.com/longtermfree/oscc) ⭐ 71 | 🐛 3 | 🌐 Lua | 📅 2024-10-02 - Dark-themed OSC.
+* [oscc](https://github.com/longtermfree/oscc) ⭐ 72 | 🐛 3 | 🌐 Lua | 📅 2024-10-02 - Dark-themed OSC.
 
 * [dark-box](https://github.com/maoiscat/mpv-dark-box) ⭐ 55 | 🐛 4 | 🌐 Lua | 📅 2022-02-04 - OSC replacement.
 
@@ -325,30 +325,30 @@ into popular sections, like Subtitles etc.
 ## Input
 
 * [cycle-commands](https://github.com/CogentRedTester/mpv-scripts/blob/master/cycle-commands.lua) ⭐ 304 | 🐛 4 | 🌐 Lua | 📅 2026-01-11 - Allows input.conf commands to be cycled through with keybinds.
-* [auto-mode](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Use mpv as video player, music player and image viewer, switch automatically between, video, audio and image mode.
+* [auto-mode](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Use mpv as video player, music player and image viewer, switch automatically between, video, audio and image mode.
 * [multi-command-if](https://github.com/VideoPlayerCode/mpv-tools/) ⭐ 192 | 🐛 3 | 🌐 JavaScript | 📅 2021-07-07 - Very powerful conditional logic and multiple action engine for your keybindings, without having to write a single line of code!
 * [InputEvent](https://github.com/Natural-Harmonia-Gropius/InputEvent) ⭐ 98 | 🐛 0 | 🌐 Lua | 📅 2026-05-14 - Enhanced input.conf with better, conflict-free, low-latency event mechanism.
 * [zones](https://github.com/wiiaboo/mpv-scripts/blob/master/zones.lua) ⭐ 98 | 🐛 3 | 🌐 Lua | 📅 2020-09-19 - Handles commands depending on where the mouse pointer is at, mostly for mouse wheel handling.
 * [repl](https://github.com/rossy/mpv-repl) ⭐ 82 | 🐛 2 | 🌐 Lua | 📅 2019-12-07 - A REPL for input commands that is displayed on the video window.
 * [Sockets](https://github.com/wis/mpvSockets) ⭐ 81 | 🐛 3 | 🌐 Lua | 📅 2024-02-13 - creates one IPC sockets per mpv instance, instead of one socket for the last started instance.   *Supports*: Linux, MacOS and Windows.
-* [leader key](https://github.com/Seme4eg/mpv-scripts/tree/master#leader) ⭐ 73 | 🐛 2 | 🌐 Lua | 📅 2026-02-24 - Adds *leader* key to your mpv. With prefixes and [which-key](https://github.com/justbur/emacs-which-key) ⚠️ Archived functionality. [demo](https://i.imgur.com/dUWFu3u.gif)
+* [leader key](https://github.com/Seme4eg/mpv-scripts/tree/master#leader) ⭐ 74 | 🐛 2 | 🌐 Lua | 📅 2026-02-24 - Adds *leader* key to your mpv. With prefixes and [which-key](https://github.com/justbur/emacs-which-key) ⚠️ Archived functionality. [demo](https://i.imgur.com/dUWFu3u.gif)
 * [blackout](https://github.com/dya-tel/mpv-scripts) ⭐ 72 | 🐛 2 | 🌐 Lua | 📅 2024-07-31 - Couldn't find the "Boss key", but you don't want someone (or simply anyone) to see what you are watching?
 * [blackout](https://github.com/sibwaf/mpv-scripts) ⭐ 72 | 🐛 2 | 🌐 Lua | 📅 2024-07-31 - A fast crossplatform boss-key, but without window minimization (and possible problems with some VO drivers).
 * [boss-key](https://github.com/detuur/mpv-scripts) ⭐ 67 | 🐛 6 | 🌐 Lua | 📅 2023-08-27 - Minimise and pause video at the same time. Windows/Linux. Eliminated the time lag in previous versions.
 * [cheatsheet](https://github.com/ento/mpv-cheatsheet) ⭐ 61 | 🐛 1 | 🌐 JavaScript | 📅 2024-06-03 - Looking up keyboard shortcuts (bindings).
 * [multisocket](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/multisocket.lua) ⭐ 48 | 🐛 4 | 🌐 C | 📅 2026-04-02 - Creates a numbered socket for each instance of mpv.
 * [gestures](https://github.com/omeryagmurlu/mpv-gestures) ⭐ 38 | 🐛 1 | 🌐 Lua | 📅 2022-09-04 - Touchscreen and mouse gestures.
-* [russian-layout-bindings](https://github.com/zenwarr/mpv-config/blob/master/scripts/russian-layout-bindings.lua) ⭐ 34 | 🐛 3 | 🌐 Lua | 📅 2025-11-16 - As mpv does not support shortcuts independent of the keyboard layout (<https://github.com/mpv-player/mpv/issues/351> ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26), this script tries to workaround this issue for some limited cases with russian (йцукен) keyboard layout. Upon startup, it takes currently active bindings from `input-bindings` property and duplicates them for russian layout. You can adapt the script for your preferred layout, but it won't (of course) work for layouts sharing unicode characters with english.
-* [touch-gestures](https://github.com/christoph-heinrich/mpv-touch-gestures) ⭐ 32 | 🐛 1 | 🌐 Lua | 📅 2023-02-03 - Gestures for play/pause, speed, volume, seeking and next/previous playlist-item.
+* [russian-layout-bindings](https://github.com/zenwarr/mpv-config/blob/master/scripts/russian-layout-bindings.lua) ⭐ 34 | 🐛 3 | 🌐 Lua | 📅 2025-11-16 - As mpv does not support shortcuts independent of the keyboard layout (<https://github.com/mpv-player/mpv/issues/351> ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28), this script tries to workaround this issue for some limited cases with russian (йцукен) keyboard layout. Upon startup, it takes currently active bindings from `input-bindings` property and duplicates them for russian layout. You can adapt the script for your preferred layout, but it won't (of course) work for layouts sharing unicode characters with english.
+* [touch-gestures](https://github.com/christoph-heinrich/mpv-touch-gestures) ⭐ 33 | 🐛 1 | 🌐 Lua | 📅 2023-02-03 - Gestures for play/pause, speed, volume, seeking and next/previous playlist-item.
 * [audio-file-keys](https://github.com/fbriere/mpv-scripts/blob/master/scripts/audio-file-keys.lua) ⭐ 30 | 🐛 2 | 🌐 Lua | 📅 2022-02-16 - Automatically apply key bindings when playing audio files.
-* [pointer-event](https://github.com/christoph-heinrich/mpv-pointer-event) ⭐ 14 | 🐛 1 | 🌐 Lua | 📅 2023-02-03 - Mutually exclusive, low latency mouse/touch input event detection. Executes configurable commands on single-click, double-click, long-click and dragging.
+* [pointer-event](https://github.com/christoph-heinrich/mpv-pointer-event) ⭐ 15 | 🐛 1 | 🌐 Lua | 📅 2023-02-03 - Mutually exclusive, low latency mouse/touch input event detection. Executes configurable commands on single-click, double-click, long-click and dragging.
 * [mpv-omniGlass](https://github.com/guarapicci/mpv-omniGlass) ⭐ 2 | 🐛 1 | 🌐 C | 📅 2026-10-16 - Touchpad gestures for mpv.
 * [boss-key-wayland](https://github.com/Man2Dev/mpv-wayland-Boss-key) ⭐ 1 | 🐛 1 | 🌐 Lua | 📅 2024-05-30 - Minimise and pause video at the same time in Linux through xdg-portals.
 * [cycle\_messages](https://gist.github.com/rrooij/59f57ff5f5a952e56bbb) - Cycle between custom OSD messages.
 
 ## Subtitle
 
-* [autosub](https://github.com/davidde/mpv-autosub) ⭐ 383 | 🐛 22 | 🌐 Lua | 📅 2023-12-24 - Automatic subtitle downloading.
+* [autosub](https://github.com/davidde/mpv-autosub) ⭐ 384 | 🐛 22 | 🌐 Lua | 📅 2023-12-24 - Automatic subtitle downloading.
 * [playphrase](https://github.com/kelciour/playphrase) ⚠️ Archived - Search and play phrases from movies and audiobooks.
 * [autosubsync](https://github.com/joaquintorres/autosubsync-mpv) ⭐ 195 | 🐛 7 | 🌐 Lua | 📅 2026-05-17 - Automatically sync subtitles using **ffsubsync**.
 * [subselect Tk](https://github.com/zenyd/mpv-scripts) ⭐ 194 | 🐛 1 | 🌐 Lua | 📅 2025-12-07 - Download subtitles with a GUI - select the one you want and automatically load them up in mpv. Supports searching for arbitrary names and different subtitle languages. Works on Windows and Linux, possibly macOS.
@@ -421,8 +421,8 @@ into popular sections, like Subtitles etc.
 
 ## Audio
 
-* [acompressor](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/acompressor.lua) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 - Dynamic range compressor using acompressor ffmpeg filter with controls to dynamically adjust parameters.
-* [smart-volume](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Replay gain alternative.
+* [acompressor](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/acompressor.lua) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 - Dynamic range compressor using acompressor ffmpeg filter with controls to dynamically adjust parameters.
+* [smart-volume](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Replay gain alternative.
 * [visualizer](https://github.com/mfcc64/mpv-scripts/blob/master/visualizer.lua) ⭐ 208 | 🐛 18 | 🌐 Lua | 📅 2025-11-07 - Various audio visualizations.
 * [firequalizer15](https://github.com/mfcc64/mpv-scripts/blob/master/firequalizer15.lua) ⭐ 208 | 🐛 18 | 🌐 Lua | 📅 2025-11-07 - Linear phase 15-bands equalizer.
 * [adevice-list](https://github.com/dyphire/mpv-scripts/blob/main/adevice-list.lua) ⭐ 129 | 🐛 1 | 🌐 Lua | 📅 2026-11-14 - Interractive audio-device list menu.
@@ -448,13 +448,13 @@ into popular sections, like Subtitles etc.
 * [sponsorblock](https://github.com/po5/mpv_sponsorblock) ⭐ 640 | 🐛 29 | 🌐 Lua | 📅 2024-05-01 - Script to skip sponsored segments of YouTube videos.
 * [youtube-search](https://github.com/CogentRedTester/mpv-scripts/blob/master/youtube-search.lua) ⭐ 304 | 🐛 4 | 🌐 Lua | 📅 2026-01-11 - A script that allows users to search youtube and open results from within mpv. Requires a couple of extra API scripts, along with curl and a personal youtube API key.
 * [quality-menu](https://github.com/christoph-heinrich/mpv-quality-menu) ⭐ 244 | 🐛 3 | 🌐 Lua | 📅 2026-01-30 - Change the streamed video and audio quality (ytdl-format) on the fly.
-* [webtorrent-hook](https://github.com/noctuid/mpv-webtorrent-hook) ⭐ 132 | 🐛 8 | 🌐 Lua | 📅 2026-02-20 - Allows streaming torrents using webtorrent (same as mpv-peerflix-hook but using webtorrent instead). Webtorrent-cli can play in mpv with `webtorrent --mpv`, but this script allows using torrent identifiers as the file argument to mpv or pasting them into the current playlist using one of the pasting scripts listed here. It also supports additional functionality like automatic file cleanup and the ability to remember the last file played in the torrent. See the readme for more information. See [here](https://github.com/noctuid/mpv-webtorrent-hook#comparison-with-webtorrent-mpv-hook) ⭐ 132 | 🐛 8 | 🌐 Lua | 📅 2026-02-20 for a comparison with the other javascript webtorrent plugin. I recommend this plugin over my others (mpv-peerflix-hook and btfs-stream).
+* [webtorrent-hook](https://github.com/noctuid/mpv-webtorrent-hook) ⭐ 133 | 🐛 8 | 🌐 Lua | 📅 2026-02-20 - Allows streaming torrents using webtorrent (same as mpv-peerflix-hook but using webtorrent instead). Webtorrent-cli can play in mpv with `webtorrent --mpv`, but this script allows using torrent identifiers as the file argument to mpv or pasting them into the current playlist using one of the pasting scripts listed here. It also supports additional functionality like automatic file cleanup and the ability to remember the last file played in the torrent. See the readme for more information. See [here](https://github.com/noctuid/mpv-webtorrent-hook#comparison-with-webtorrent-mpv-hook) ⭐ 133 | 🐛 8 | 🌐 Lua | 📅 2026-02-20 for a comparison with the other javascript webtorrent plugin. I recommend this plugin over my others (mpv-peerflix-hook and btfs-stream).
 * [streamsave](https://github.com/Sagnac/streamsave) ⭐ 131 | 🐛 2 | 🌐 Lua | 📅 2024-07-19 - Save live streams without encoding.
 * [youtube-download](https://github.com/cvzi/mpv-youtube-download) ⭐ 108 | 🐛 3 | 🌐 Lua | 📅 2023-10-17 - Download YouTube audio and video with one key press.
 * [play-with](https://github.com/grmat/play-with) ⭐ 105 | 🐛 4 | 🌐 JavaScript | 📅 2020-05-28 - A web browser extension that can open a video stream on a web page with an external player.
 * [mpvDLNA](https://github.com/chachmu/mpvDLNA) ⭐ 90 | 🐛 9 | 🌐 JavaScript | 📅 2024-08-18 - Browse and watch content hosted on DLNA servers.
 * [youtube-upnext](https://github.com/cvzi/mpv-youtube-upnext) ⭐ 80 | 🐛 8 | 🌐 Lua | 📅 2026-10-11 - A menu for (auto) playing YouTube's "up next"/recommended videos, that show up on the right side on the website.
-* [jellyfin](https://github.com/EmperorPenguin18/mpv-jellyfin) ⭐ 74 | 🐛 5 | 🌐 Lua | 📅 2026-03-22 - Turns mpv into a Jellyfin client.
+* [jellyfin](https://github.com/EmperorPenguin18/mpv-jellyfin) ⭐ 73 | 🐛 5 | 🌐 Lua | 📅 2026-03-22 - Turns mpv into a Jellyfin client.
 * [ytdlautoformat](https://github.com/Samillion/mpv-ytdlautoformat) ⭐ 59 | 🐛 0 | 🌐 Lua | 📅 2026-04-10 - Automatically adjusts `ytdl-format` (yt-dlp) for specified domains.
 * [acestream](https://github.com/Digitalone1/mpv-acestream) ⭐ 48 | 🐛 5 | 🌐 Lua | 📅 2025-01-08 - Add AceStream protocol handler to mpv. Let the user open streams by dropping Acestream links into mpv GUI or by passing them as command line argument.
 * [selectformat](https://github.com/ghesy/mpv-selectformat) ⭐ 36 | 🐛 0 | 🌐 Lua | 📅 2025-12-11 - Select the format (quality) of internet videos.
@@ -465,13 +465,13 @@ into popular sections, like Subtitles etc.
 * [youtube-queue](https://github.com/ksyasuda/mpv-youtube-queue) ⭐ 18 | 🐛 0 | 🌐 Lua | 📅 2026-03-09 - Implements the YouTube 'Add to Queue' functionality. Allows adding video urls to the queue from the clipboard, and provides a menu for interacting with the queue.
 * [btfs-stream](https://github.com/noctuid/mpv-btfs-stream) ⭐ 17 | 🐛 1 | 🌐 Lua | 📅 2021-07-16 - Allows streaming torrents using btfs. As far as I can tell, it is much simpler than the above scripts (no long shell script execution) and much more configurable (the other scripts have no settings). This is much slower than using webtorrent though, so I recommend using webtorrent-hook instead.
 * [reduce\_stream\_cache](https://github.com/divout/mpv_reduce_stream_cache) ⭐ 13 | 🐛 0 | 🌐 JavaScript | 📅 2023-11-02 - Reduces MPV cache for streams by increasing playback speed. Works with Twitch through Streamlink.
-* [confluence](https://github.com/ftk/mpv-confluence) ⭐ 12 | 🐛 3 | 🌐 Lua | 📅 2023-11-19 - Open magnet links using [confluence](https://github.com/anacrolix/confluence) ⭐ 266 | 🐛 6 | 🌐 Go | 📅 2026-11-18 HTTP service. Recommended to use [modified script](https://github.com/ftk/mpv-confluence/tree/torrserver) ⭐ 12 | 🐛 3 | 🌐 Lua | 📅 2023-11-19 for [TorrServer](https://github.com/YouROK/TorrServer) ⭐ 3,263 | 🐛 38 | 🌐 Go | 📅 2026-11-27 instead.
+* [confluence](https://github.com/ftk/mpv-confluence) ⭐ 12 | 🐛 3 | 🌐 Lua | 📅 2023-11-19 - Open magnet links using [confluence](https://github.com/anacrolix/confluence) ⭐ 266 | 🐛 6 | 🌐 Go | 📅 2026-11-18 HTTP service. Recommended to use [modified script](https://github.com/ftk/mpv-confluence/tree/torrserver) ⭐ 12 | 🐛 3 | 🌐 Lua | 📅 2023-11-19 for [TorrServer](https://github.com/YouROK/TorrServer) ⭐ 3,267 | 🐛 38 | 🌐 Go | 📅 2026-11-27 instead.
+* [last.fm scrobbler](https://github.com/MugoSquero/mpv_scrobbler) ⭐ 12 | 🐛 1 | 🌐 Lua | 📅 2026-09-04 - Sends the information about playing tracks to [last.fm](http://last.fm/), see <http://www.last.fm/help/faq?category=99> for more info.
 * [spotify](https://github.com/olivierlemoal/mpv-spotify-script) ⚠️ Archived - Add current playing title to an user defined Spotify playlist.
-* [last.fm scrobbler](https://github.com/MugoSquero/mpv_scrobbler) ⭐ 11 | 🐛 1 | 🌐 Lua | 📅 2026-09-04 - Sends the information about playing tracks to [last.fm](http://last.fm/), see <http://www.last.fm/help/faq?category=99> for more info.
-* [torrserver](https://github.com/kritma/mpv-torrserver) ⭐ 10 | 🐛 0 | 🌐 Lua | 📅 2024-02-05 - Allows streaming torrents using [TorrServer](https://github.com/YouROK/TorrServer) ⭐ 3,263 | 🐛 38 | 🌐 Go | 📅 2026-11-27. Support magnet links and .torrent files
+* [torrserver](https://github.com/kritma/mpv-torrserver) ⭐ 10 | 🐛 0 | 🌐 Lua | 📅 2024-02-05 - Allows streaming torrents using [TorrServer](https://github.com/YouROK/TorrServer) ⭐ 3,267 | 🐛 38 | 🌐 Go | 📅 2026-11-27. Support magnet links and .torrent files
 * [btfs-hook](https://github.com/aitet/mpv-btfs-hook) ⭐ 10 | 🐛 1 | 🌐 Lua | 📅 2023-08-06 - Allows streaming torrents using FUSE via btfs.
 * [peerflix-hook](https://github.com/noctuid/mpv-peerflix-hook) ⚠️ Archived - Stream magnet links in mpv with peerflix.
-* [torrserver-hook](https://github.com/eNV25/mpv-torrserver-hook) ⭐ 6 | 🐛 0 | 🌐 Lua | 📅 2026-06-07 - Allows for playback of media from the BitTorrent network using [TorrServer](https://github.com/YouROK/TorrServer) ⭐ 3,263 | 🐛 38 | 🌐 Go | 📅 2026-11-27.
+* [torrserver-hook](https://github.com/eNV25/mpv-torrserver-hook) ⭐ 6 | 🐛 0 | 🌐 Lua | 📅 2026-06-07 - Allows for playback of media from the BitTorrent network using [TorrServer](https://github.com/YouROK/TorrServer) ⭐ 3,267 | 🐛 38 | 🌐 Go | 📅 2026-11-27.
 * [yledl](https://github.com/pekkarr/mpv-yledl) ⭐ 6 | 🐛 1 | 🌐 Lua | 📅 2021-05-14 - Watch videos from YLE Areena in mpv using yle-dl
 * [sopcast](https://github.com/Akemi/mpv-sopcast-hook) ⭐ 4 | 🐛 0 | 🌐 Lua | 📅 2017-01-23 - Adds support for sop\:// urls.
 * [sponsorblock\_minimal](https://codeberg.org/jouni/mpv_sponsorblock_minimal) - More simple version of the sponsorblock script.
@@ -483,9 +483,9 @@ into popular sections, like Subtitles etc.
 
 ## Video
 
-* [autocrop](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autocrop.lua) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 - Automatically crop the video by using lavfi's cropdetect filter to detect black bars.
-* [autodeint](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autodeint.lua) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 - Automatically deinterlace the video by using lavfi's idet filter to detect interlaced content.
-* [cycle-deinterlace-pullup](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/cycle-deinterlace-pullup.lua) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 - Cycle between deinterlacing, pullup (IVTC), and both filters off.
+* [autocrop](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autocrop.lua) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 - Automatically crop the video by using lavfi's cropdetect filter to detect black bars.
+* [autodeint](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autodeint.lua) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 - Automatically deinterlace the video by using lavfi's idet filter to detect interlaced content.
+* [cycle-deinterlace-pullup](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/cycle-deinterlace-pullup.lua) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 - Cycle between deinterlacing, pullup (IVTC), and both filters off.
 * [use-cpu](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/use-cpu.lua) ⭐ 1,458 | 🐛 2 | 🌐 Lua | 📅 2026-11-11 - If the width of the video is greater than 3000 or the height of the video is greater than 2000, it will automatically switch back to using cpu decoding.
 * [crop](https://github.com/occivink/mpv-scripts#croplua) ⭐ 494 | 🐛 43 | 🌐 Lua | 📅 2025-11-01 - Crop the video by defining the target rectangle with the cursor.
 * [blur-edges](https://github.com/occivink/mpv-scripts#blur-edgeslua) ⭐ 494 | 🐛 43 | 🌐 Lua | 📅 2025-11-01 - Replace black bars with a blurry copy of the video.
@@ -509,7 +509,7 @@ into popular sections, like Subtitles etc.
 * [autocomplex.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/autocomplex.lua) ⭐ 19 | 🐛 1 | 🌐 Lua | 📅 2024-10-05 - Accurate stereo spectrum overlay, with volume bars. Has many options for showfreqs, showvolume, moving overlays, colormixes, normalizers, interpolation, etc. Easy to distinguish stereo from mono.  Has many script-messages. For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, etc.  [Example](https://github.com/TinosNitso/mpv-scripts/releases/download/v1.5.5/SCREENSHOT.webp) ⭐ 19 | 🐛 1 | 🌐 Lua | 📅 2024-10-05 of dual-complex.
 * [automask.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/automask.lua) ⭐ 19 | 🐛 1 | 🌐 Lua | 📅 2024-10-05 - Applies filterchain to animated masked region with inversion (blinking) & invisibility. `geq` uses any formula. Smooth toggle with double-mute. Comes with 14 examples, including blinking monacle, binacles, pentagon, spinning triangle, scanning visors etc. Has many script-messages.  For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, jpg, etc. [Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.webp) mask.
 * [display-plugin](https://github.com/dyphire/mpv-display-plugin) ⭐ 19 | 🐛 0 | 🌐 C | 📅 2025-05-26 - More display properties for mpv, support toggle Windows HDR.
-* [BoxToWide](https://github.com/Samillion/mpv-boxtowide) ⭐ 14 | 🐛 0 | 🌐 Lua | 📅 2026-02-25 - A simple mpv script to change 4:3 aspect-ratio of video files/streams to 16:9 automatically.
+* [BoxToWide](https://github.com/Samillion/mpv-boxtowide) ⭐ 15 | 🐛 0 | 🌐 Lua | 📅 2026-02-25 - A simple mpv script to change 4:3 aspect-ratio of video files/streams to 16:9 automatically.
 * [sview](https://github.com/he2a/mpv-scripts) ⭐ 13 | 🐛 0 | 🌐 Lua | 📅 2026-02-26 - Displays all loaded shaders in a clean format. It suppresses the default OSD message, allowing the custom list to be viewed by toggling it or when changing shaders.
 * [mvtools-script](https://github.com/maoiscat/mpv-mvtools-script) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2024-02-22 - vapoursynth-mvtools script.
 * [waveform](https://github.com/MikelSotomonte/mpv-waveform/tree/main) ⭐ 10 | 🐛 0 | 🌐 Lua | 📅 2023-02-02 - Displays a waveform of the video in real-time.
@@ -529,12 +529,12 @@ into popular sections, like Subtitles etc.
 * [thumbfast](https://github.com/po5/thumbfast) ⭐ 1,778 | 🐛 57 | 🌐 Lua | 📅 2026-11-25 - High-performance on-the-fly thumbnailer for mpv.
 * [image-viewer](https://github.com/occivink/mpv-image-viewer) ⭐ 367 | 🐛 17 | 🌐 Lua | 📅 2024-11-23 - Configuration, scripts and tips for using mpv as an image viewer.
 * [contact-sheet](https://github.com/occivink/mpv-gallery-view) ⭐ 258 | 🐛 27 | 🌐 Lua | 📅 2024-09-27 - Display thumbnails of the current file in the style of a contact sheet.
-* [auto-mode](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Use mpv as video player, music player and image viewer, switch automatically between, video, audio and image mode.
+* [auto-mode](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Use mpv as video player, music player and image viewer, switch automatically between, video, audio and image mode.
 * [screenshotfolder](https://github.com/zydezu/mpvconfig/blob/main/scripts/screenshotfolder.lua) ⭐ 115 | 🐛 0 | 🌐 Lua | 📅 2026-11-24 - Place screenshots into folders for each video, along with timestamping them.
 * [crop\_script](https://github.com/TheAMM/mpv_crop_script) ⭐ 102 | 🐛 3 | 🌐 Python | 📅 2020-02-21 - Take cropped screenshots.
 * [clipshot](https://github.com/ObserverOfTime/mpv-scripts/blob/master/clipshot.lua) ⭐ 54 | 🐛 1 | 🌐 Lua | 📅 2025-06-28 - Screenshot the video (with subs, without subs or the whole window) and copy it to the clipboard. For Windows, Linux/BSD and MacOs
 * [gif-generator](https://github.com/the-honey/mpv-gif-generator) ⭐ 54 | 🐛 8 | 🌐 Lua | 📅 2022-01-26 - Creates animated gifs using hotkeys.
-* [gallery-dl\_hook](https://github.com/jgreco/mpv-scripts/blob/master/gallery-dl_hook.lua) ⭐ 47 | 🐛 3 | 🌐 Lua | 📅 2019-10-10 - Load online image galleries (imgur, etc) as playlists using [gallery-dl](https://github.com/mikf/gallery-dl/) ⭐ 20,675 | 🐛 1,057 | 🌐 Python | 📅 2026-11-21.
+* [gallery-dl\_hook](https://github.com/jgreco/mpv-scripts/blob/master/gallery-dl_hook.lua) ⭐ 47 | 🐛 3 | 🌐 Lua | 📅 2019-10-10 - Load online image galleries (imgur, etc) as playlists using [gallery-dl](https://github.com/mikf/gallery-dl/) ⭐ 20,682 | 🐛 1,060 | 🌐 Python | 📅 2026-11-21.
 * [screenshot-mosaic](https://github.com/noaione/mpv-js-scripts) ⭐ 44 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-25 - Create a mosaic/thumbnail image.
 * [screenshot-to-clipboard](https://github.com/zc62/mpv-scripts/blob/master/screenshot-to-clipboard.js) ⭐ 43 | 🐛 0 | 🌐 Lua | 📅 2020-08-28 - Takes a screenshot and saves it to the clipboard.
 * [waifu2x](https://github.com/jonniek/mpv-waifu2x) ⭐ 36 | 🐛 0 | 🌐 Lua | 📅 2019-11-17 - Take screenshot and convert images with waifu2x.
@@ -587,24 +587,24 @@ into popular sections, like Subtitles etc.
 
 ## Library
 
-* [extended-menu](https://github.com/Seme4eg/mpv-scripts/tree/master/script-modules) ⭐ 73 | 🐛 2 | 🌐 Lua | 📅 2026-02-24 - API to create a searchable menu (command palette).
+* [extended-menu](https://github.com/Seme4eg/mpv-scripts/tree/master/script-modules) ⭐ 74 | 🐛 2 | 🌐 Lua | 📅 2026-02-24 - API to create a searchable menu (command palette).
 * [osc-framework](https://github.com/maoiscat/mpv-osc-framework) ⭐ 61 | 🐛 1 | 🌐 Lua | 📅 2026-08-23 - OSC framework to help build your custom OSC.
 * [user-input](https://github.com/CogentRedTester/mpv-user-input) ⭐ 58 | 🐛 1 | 🌐 Lua | 📅 2023-12-27 - API to request text user input.
 * [scroll-list](https://github.com/CogentRedTester/mpv-scroll-list) ⭐ 48 | 🐛 3 | 🌐 Lua | 📅 2025-01-10 - API to create interactive scrollable lists
 
 ## Other
 
-* [ontop-playback](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/ontop-playback.lua) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 - Disables the ontop property when pausing, and enables it again when unpausing the video, if it was disabled. Change it only when the player is not in fullscreen to prevent screen flickering.
-* [pause-when-minimize](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/pause-when-minimize.lua) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 - Pauses the player video when minimizing, and unpauses it when brought up again.
-* [single-instance](https://github.com/mpv-player/mpv/issues/43#issuecomment-2496083283) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26 - Reuse the existing mpv window when opening new files rather than spawning a new window.
+* [ontop-playback](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/ontop-playback.lua) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 - Disables the ontop property when pausing, and enables it again when unpausing the video, if it was disabled. Change it only when the player is not in fullscreen to prevent screen flickering.
+* [pause-when-minimize](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/pause-when-minimize.lua) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 - Pauses the player video when minimizing, and unpauses it when brought up again.
+* [single-instance](https://github.com/mpv-player/mpv/issues/43#issuecomment-2496083283) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28 - Reuse the existing mpv window when opening new files rather than spawning a new window.
 * [local-language](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/local-language.lua) ⭐ 1,458 | 🐛 2 | 🌐 Lua | 📅 2026-11-11 - Let the text displayed by osd become the language you are most familiar with, that is, language localization, such as 【volume: 100%】 becomes 【音量:100%】.
 * [SmartCopyPaste-3.0](https://github.com/Eisa01/mpv-scripts#smartcopypaste) ⭐ 849 | 🐛 56 | 🌐 Lua | 📅 2025-06-21 - Powerful copy paste features. Paste URL or local videos directly to mpv. Copy URL or currently playing video in mpv player then paste to access at a later time. Add videos to playlist simply by pasting. Much more explained in the link above.
 * [SmartCopyPaste-II-3.0](https://github.com/Eisa01/mpv-scripts#smartcopypaste_ii) ⭐ 849 | 🐛 56 | 🌐 Lua | 📅 2025-06-21 - Powerful copy paste and clipboard list features using a log file. Select, filter, and search from your clipboard list. Paste URL or local videos directly to mpv. Copy URL or currently playing video in mpv player then paste to access at a later time. Paste to access previously copied times of same video. Much more explained in the link above.
 * [webm](https://github.com/ekisu/mpv-webm) ⭐ 682 | 🐛 61 | 🌐 MoonScript | 📅 2026-10-04 - WebM converter based on MoonScript.
 * [encode](https://github.com/occivink/mpv-scripts#encodelua) ⭐ 494 | 🐛 43 | 🌐 Lua | 📅 2025-11-01 - Re-encode or remux part of the current video. Can also preserve some filters, such as "crop".
-* [vr-reversal](https://github.com/dfaker/VR-reversal) ⭐ 402 | 🐛 11 | 🌐 Lua | 📅 2024-05-21 - View 3D side-by-side video as a 2D video, allows you to look around and zoom within the video, logs the head motions to a file for later rendering out to a 2D video with ffmpeg.
-* [misc](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Execute Lua code from input.conf.
-* [misc](https://github.com/stax76/mpv-scripts) ⭐ 234 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Restart mpv restoring the properties path, time-pos, pause and volume.
+* [vr-reversal](https://github.com/dfaker/VR-reversal) ⭐ 403 | 🐛 11 | 🌐 Lua | 📅 2024-05-21 - View 3D side-by-side video as a 2D video, allows you to look around and zoom within the video, logs the head motions to a file for later rendering out to a 2D video with ffmpeg.
+* [misc](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Execute Lua code from input.conf.
+* [misc](https://github.com/stax76/mpv-scripts) ⭐ 233 | 🐛 9 | 🌐 Lua | 📅 2025-11-26 - Restart mpv restoring the properties path, time-pos, pause and volume.
 * [copy-paste-URL](https://github.com/zenyd/mpv-scripts) ⭐ 194 | 🐛 1 | 🌐 Lua | 📅 2025-12-07 - Paste URLs directly from clipboard into mpv
 * [quick-scale](https://github.com/VideoPlayerCode/mpv-tools/) ⭐ 192 | 🐛 3 | 🌐 JavaScript | 📅 2021-07-07 - Quickly scale the video player to a target size, with full control over target scale and max scale. Helps you effortlessly resize a video to fit on your desktop, or any other video dimensions you need!
 * [manga-reader](https://github.com/Dudemanguy/mpv-manga-reader) ⭐ 176 | 🐛 9 | 🌐 Lua | 📅 2026-06-23 - Script for using mpv as a manga reader.
@@ -679,11 +679,11 @@ into popular sections, like Subtitles etc.
 
 # Streaming Tools
 
-* [jellyfin mpv shim](https://github.com/jellyfin/jellyfin-mpv-shim) ⭐ 2,632 | 🐛 225 | 🌐 Python | 📅 2026-11-26 - Jellyfin (Emby/Plex alternative) Client, based on Python.
+* [jellyfin mpv shim](https://github.com/jellyfin/jellyfin-mpv-shim) ⭐ 2,632 | 🐛 225 | 🌐 Python | 📅 2026-11-28 - Jellyfin (Emby/Plex alternative) Client, based on Python.
 * [ff2mpv](https://github.com/woodruffw/ff2mpv) ⭐ 653 | 🐛 12 | 🌐 PowerShell | 📅 2026-10-08 - A Firefox/Chrome extension for playing URLs in mpv, based on PowerShel/Shell/Python/JavaScript.
 * [Botflix/stream-cli](https://github.com/kaboussi/Botflix) ⚠️ Archived - Command-line tool that combines scrapy and webtorrent for streaming movies, based on Python/TUI.
 * [plex-mpv-shim](https://github.com/iwalton3/plex-mpv-shim) ⭐ 412 | 🐛 71 | 🌐 Python | 📅 2025-10-20 - Cast media from Plex Mobile and Web apps to MPV, based on Python.
-* [play-with-mpv](https://github.com/Thann/play-with-mpv) ⭐ 371 | 🐛 54 | 🌐 JavaScript | 📅 2024-06-08 - Chrome extension for playing URLs in mpv, based on JavaScript/Python/Web.
+* [play-with-mpv](https://github.com/Thann/play-with-mpv) ⭐ 372 | 🐛 54 | 🌐 JavaScript | 📅 2024-06-08 - Chrome extension for playing URLs in mpv, based on JavaScript/Python/Web.
 * [orion](https://github.com/alamminsalo/orion) ⚠️ Archived - Unmaintained cross platform Twitch.tv client, based on C++/QT/QML.
 * [webtorrent-mpv-hook](https://github.com/mrxdst/webtorrent-mpv-hook) ⭐ 202 | 🐛 12 | 🌐 TypeScript | 📅 2026-08-23 - Adds a hook that allows mpv to stream torrents using webtorrent.
 * [Plaincast](https://github.com/aykevl/plaincast) ⚠️ Archived - Unmaintained Linux server that acts like a lightweight/headless Chromecast that only includes YouTube, based on Golang.
@@ -694,8 +694,8 @@ into popular sections, like Subtitles etc.
 
 # User Configuration
 
-* [dyphire](https://github.com/dyphire/mpv-config) ⭐ 1,960 | 🐛 6 | 🌐 GLSL | 📅 2026-11-14
-* [Zabooby](https://github.com/Zabooby/mpv-config) ⭐ 585 | 🐛 0 | 🌐 GLSL | 📅 2026-08-13
+* [dyphire](https://github.com/dyphire/mpv-config) ⭐ 1,961 | 🐛 6 | 🌐 GLSL | 📅 2026-11-14
+* [Zabooby](https://github.com/Zabooby/mpv-config) ⭐ 586 | 🐛 0 | 🌐 GLSL | 📅 2026-08-13
 * [noelsimbolon](https://github.com/noelsimbolon/mpv-config) ⭐ 314 | 🐛 2 | 🌐 GLSL | 📅 2026-04-30
 * [Natural-Harmonia-Gropius](https://github.com/Natural-Harmonia-Gropius/mpv_config) ⭐ 108 | 🐛 0 | 🌐 GLSL | 📅 2026-11-25
 * [tuilakhanh](https://github.com/tuilakhanh/mpv-config) ⭐ 73 | 🐛 0 | 🌐 GLSL | 📅 2026-08-18
@@ -704,13 +704,13 @@ into popular sections, like Subtitles etc.
 * [qwerty12](https://github.com/qwerty12/mpv-config) ⭐ 11 | 🐛 1 | 🌐 Lua | 📅 2023-08-03
 * [DonCanjas](https://github.com/DonCanjas/mpv-dotfiles) ⭐ 10 | 🐛 1 | 🌐 Lua | 📅 2025-12-02
 * [mustaqimM](https://github.com/mustaqimM/mpv-scripts) ⭐ 8 | 🐛 2 | 🌐 Lua | 📅 2023-12-27
-* [Awan](https://github.com/Awan/cfg/tree/master/mpv/.config/mpv) ⭐ 0 | 🐛 1 | 🌐 Vim Script | 📅 2026-11-27
+* [Awan](https://github.com/Awan/cfg/tree/master/mpv/.config/mpv) ⭐ 0 | 🐛 1 | 🌐 Vim Script | 📅 2026-11-28
 * [Glow](https://glowmpv.github.io)
 
 # Social Tools
 
 * [Syncplay](https://syncplay.pl) - Synchronize playback on mpv/VLC/MPC on many computers and chat with friends. Cross-platform, based on Python.
-* [KikoPlay](https://github.com/KikoPlayProject/KikoPlay) ⭐ 2,270 | 🐛 7 | 🌐 C++ | 📅 2026-11-08 - Cross-platform [Danmu](https://en.wikipedia.org/wiki/Danmu) player, based on C++/QT.
+* [KikoPlay](https://github.com/KikoPlayProject/KikoPlay) ⭐ 2,271 | 🐛 7 | 🌐 C++ | 📅 2026-11-08 - Cross-platform [Danmu](https://en.wikipedia.org/wiki/Danmu) player, based on C++/QT.
 
 # Video Conversion
 
@@ -719,10 +719,10 @@ into popular sections, like Subtitles etc.
 
 # Shaders
 
-* [Anime4K](https://github.com/bloc97/Anime4K) ⭐ 21,683 | 🐛 119 | 🌐 Jupyter Notebook | 📅 2024-08-17 - A series of shaders designed to scale and enhance anime. Includes shaders for line sharpening, artefact removal, denoising, upscaling, and more.
+* [Anime4K](https://github.com/bloc97/Anime4K) ⭐ 21,685 | 🐛 119 | 🌐 Jupyter Notebook | 📅 2024-08-17 - A series of shaders designed to scale and enhance anime. Includes shaders for line sharpening, artefact removal, denoising, upscaling, and more.
 * [FSRCNN](https://github.com/igv/FSRCNN-TensorFlow/releases) ⭐ 511 | 🐛 0 | 🌐 Python | 📅 2021-04-12 - Prescaler based on layered convolutional networks.
-* [nnedi3 and ravu](https://github.com/bjin/mpv-prescalers/tree/master) ⭐ 456 | 🐛 6 | 📅 2024-01-24 - User shaders for prescaling.
-* [ArtCNN](https://github.com/Artoriuz/ArtCNN) ⭐ 394 | 🐛 2 | 🌐 GLSL | 📅 2026-10-22 - Luma doublers trained on Manga109.
+* [nnedi3 and ravu](https://github.com/bjin/mpv-prescalers/tree/master) ⭐ 457 | 🐛 6 | 📅 2024-01-24 - User shaders for prescaling.
+* [ArtCNN](https://github.com/Artoriuz/ArtCNN) ⭐ 395 | 🐛 2 | 🌐 GLSL | 📅 2026-10-22 - Luma doublers trained on Manga109.
 * [AniSD ArtCNN](https://github.com/Sirosky/Upscale-Hub/releases/tag/AniSD-ArtCNN) ⭐ 369 | 🐛 4 | 📅 2025-06-08 - AniSD ArtCNN shader for standard definition anime content.
 * [Ani4K v2 ArtCNN](https://github.com/Sirosky/Upscale-Hub/releases/tag/Ani4k-v2-ArtCNN) ⭐ 369 | 🐛 4 | 📅 2025-06-08 - Ani4K shader v2 targets modern anime, from high quality Bluray to crappy WEB releases, for upscaling to either 2K or 4K.
 * [hdr-toys](https://github.com/natural-harmonia-gropius/hdr-toys) ⭐ 199 | 🐛 17 | 🌐 GLSL | 📅 2026-11-01 - Componentized Rec.2100 to Rec.709 conversion shader.
@@ -768,10 +768,10 @@ into popular sections, like Subtitles etc.
 
 # Launcher
 
-* <https://github.com/mpv-player/mpv/blob/master/TOOLS/umpv> ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26
+* <https://github.com/mpv-player/mpv/blob/master/TOOLS/umpv> ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28
 * <https://github.com/davatorium/rofi> ⭐ 16,568 | 🐛 120 | 🌐 C | 📅 2026-11-23
-* <https://github.com/Flow-Launcher/Flow.Launcher> ⭐ 16,109 | 🐛 331 | 🌐 C# | 📅 2026-11-26
-* <https://github.com/ikas-mc/ContextMenuForWindows11> ⭐ 2,949 | 🐛 24 | 🌐 C# | 📅 2026-11-02
+* <https://github.com/Flow-Launcher/Flow.Launcher> ⭐ 16,116 | 🐛 345 | 🌐 C# | 📅 2026-11-28
+* <https://github.com/ikas-mc/ContextMenuForWindows11> ⭐ 2,949 | 🐛 22 | 🌐 C# | 📅 2026-11-28
 * <https://github.com/stax76/OpenWithPlusPlus> ⭐ 444 | 🐛 10 | 🌐 Visual Basic .NET | 📅 2025-11-26
 * <https://github.com/stax76/Flow.Launcher.Plugin.Favorites> ⭐ 75 | 🐛 9 | 🌐 C# | 📅 2025-11-26
 * <https://www.google.com/search?q=external+application+launcher>
@@ -791,17 +791,17 @@ into popular sections, like Subtitles etc.
 
 # Building
 
-* [Compiling for Windows](https://github.com/mpv-player/mpv/blob/master/DOCS/compile-windows.md) ⭐ 38,322 | 🐛 1,203 | 🌐 C | 📅 2026-11-26
-* [Building mpv and libmpv using wsl2 and Ubuntu](https://github.com/mpvnet-player/mpv.net/wiki/Building-mpv-and-libmpv-using-wsl2-and-Ubuntu) ⭐ 5,586 | 🐛 155 | 🌐 C# | 📅 2026-02-09
-* [Media Auto Build Suite (MABS)](https://github.com/m-ab-s/media-autobuild_suite) ⭐ 1,831 | 🐛 204 | 🌐 Shell | 📅 2026-11-25
+* [Compiling for Windows](https://github.com/mpv-player/mpv/blob/master/DOCS/compile-windows.md) ⭐ 38,338 | 🐛 1,202 | 🌐 C | 📅 2026-11-28
+* [Building mpv and libmpv using wsl2 and Ubuntu](https://github.com/mpvnet-player/mpv.net/wiki/Building-mpv-and-libmpv-using-wsl2-and-Ubuntu) ⭐ 5,588 | 🐛 155 | 🌐 C# | 📅 2026-02-09
+* [Media Auto Build Suite (MABS)](https://github.com/m-ab-s/media-autobuild_suite) ⭐ 1,831 | 🐛 204 | 🌐 Shell | 📅 2026-11-28
 * [Helper scripts to compile mpv on Linux](https://github.com/mpv-player/mpv-build) ⭐ 497 | 🐛 9 | 🌐 Shell | 📅 2025-11-02
 * [crosscompile-mingw-tedious](https://github.com/qyot27/mpv/blob/extra-new/DOCS/crosscompile-mingw-tedious.txt) ⭐ 2 | 🐛 3 | 🌐 C | 📅 2025-04-19
 
 # Library
 
-* [python](https://github.com/jaseg/python-mpv) ⭐ 636 | 🐛 30 | 🌐 Python | 📅 2025-04-25 - Python interface.
+* [python](https://github.com/jaseg/python-mpv) ⭐ 636 | 🐛 31 | 🌐 Python | 📅 2025-04-25 - Python interface.
 * [js](https://github.com/Kagami/mpv.js) ⭐ 446 | 🐛 20 | 🌐 C++ | 📅 2024-01-17 - Embeddable player for Electron/NW\.js (JavaScript).
-* [Kit](https://github.com/mpvkit/MPVKit) ⭐ 215 | 🐛 13 | 🌐 Swift | 📅 2026-11-23 - MPVKit is a collection of tools to use mpv in iOS, macOS, tvOS applications. It includes scripts to build mpv native libraries.
+* [Kit](https://github.com/mpvkit/MPVKit) ⭐ 216 | 🐛 13 | 🌐 Swift | 📅 2026-11-23 - MPVKit is a collection of tools to use mpv in iOS, macOS, tvOS applications. It includes scripts to build mpv native libraries.
 * [easy](https://github.com/mpv-easy/mpv-easy) ⭐ 147 | 🐛 78 | 🌐 TypeScript | 📅 2026-09-29 - TS and React GUI toolkit for mpv script.
 * [object pascal](https://github.com/URUWorks/UW_MPVPlayer) ⭐ 34 | 🐛 0 | 🌐 Pascal | 📅 2026-11-21 - Embeddable player for Object Pascal.
 * [py](https://github.com/marcan/pympv) ⭐ 20 | 🐛 0 | 🌐 Cython | 📅 2025-07-26 - Another Python interface.
@@ -815,11 +815,11 @@ into popular sections, like Subtitles etc.
 
 # Other Tools
 
-* [Memento](https://github.com/ripose-jp/Memento) ⭐ 1,517 | 🐛 28 | 🌐 C++ | 📅 2026-11-21 - Cross-platform video player for studying Japanese, based on C++/QT.
-* [gnome-shell-extension-caffeine](https://github.com/eonpatapon/gnome-shell-extension-caffeine) ⭐ 809 | 🐛 47 | 🌐 JavaScript | 📅 2026-11-11 - Prevent the display from turning off (Gnome doesn't support the idle-inhibit protocol on Wayland) and disable the 'night light' when a mpv window is in focus.
+* [Memento](https://github.com/ripose-jp/Memento) ⭐ 1,516 | 🐛 28 | 🌐 C++ | 📅 2026-11-21 - Cross-platform video player for studying Japanese, based on C++/QT.
+* [gnome-shell-extension-caffeine](https://github.com/eonpatapon/gnome-shell-extension-caffeine) ⭐ 809 | 🐛 48 | 🌐 JavaScript | 📅 2026-11-11 - Prevent the display from turning off (Gnome doesn't support the idle-inhibit protocol on Wayland) and disable the 'night light' when a mpv window is in focus.
 * [install](https://github.com/rossy/mpv-install) ⭐ 474 | 🐛 7 | 🌐 Batchfile | 📅 2021-09-03 - Sets up file associations for mpv on Windows.
 * [blitzloop](https://github.com/marcan/blitzloop) ⭐ 231 | 🐛 14 | 🌐 Python | 📅 2026-11-25 - Linux karaoke software, based on Python/OpenGL.
-* [mpvQC](https://github.com/mpvqc/mpvQC) ⭐ 79 | 🐛 3 | 🌐 Python | 📅 2026-11-26 - Cross-platform application for quality control of videos, based on Python/QT.
+* [mpvQC](https://github.com/mpvqc/mpvQC) ⭐ 79 | 🐛 4 | 🌐 Python | 📅 2026-11-28 - Cross-platform application for quality control of videos, based on Python/QT.
 * [vidify](https://vidify.org) - Cross-platform app that detects playing songs on your device and plays their music videos anywhere, based on Python.
 * [Karaoke Mugen](https://karaokes.moe/de/) - Cross-platform karaoke management app, based on JavaScript/node.js/Web.
 
