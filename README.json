@@ -17,7 +17,7 @@
                 "id": 347905832,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-26T08:22:17Z",
+                "last_commit": "2026-12-02T08:04:17Z",
                 "open_issues": 92,
                 "owner": "smplayer-dev",
                 "repo": "smplayer",
@@ -42,7 +42,7 @@
                 "open_issues": 24,
                 "owner": "tsl0922",
                 "repo": "ImPlay",
-                "stars": 794,
+                "stars": 793,
                 "topics": [
                   "audio-player",
                   "cross-platform",
@@ -205,7 +205,7 @@
                 "open_issues": 155,
                 "owner": "mpvnet-player",
                 "repo": "mpv.net",
-                "stars": 5596,
+                "stars": 5601,
                 "topics": [
                   "audio-player",
                   "command-line",
@@ -246,7 +246,7 @@
                 "open_issues": 1,
                 "owner": "422658476",
                 "repo": "MPV-EASY-Player",
-                "stars": 1459,
+                "stars": 1461,
                 "topics": [
                   "audio-player",
                   "ffmpeg",
@@ -284,11 +284,11 @@
                 "id": 383450035,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-12-01T05:29:22Z",
-                "open_issues": 119,
+                "last_commit": "2026-12-02T12:11:35Z",
+                "open_issues": 120,
                 "owner": "mpc-qt",
                 "repo": "mpc-qt",
-                "stars": 1167,
+                "stars": 1168,
                 "topics": [
                   "audio-player",
                   "clone",
@@ -447,8 +447,8 @@
                 "id": 85048227,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T06:51:29Z",
-                "open_issues": 34,
+                "last_commit": "2026-12-02T05:57:33Z",
+                "open_issues": 21,
                 "owner": "linuxdeepin",
                 "repo": "deepin-movie-reborn",
                 "stars": 90,
@@ -497,10 +497,10 @@
                 "language": "Kotlin",
                 "license": "MIT",
                 "last_commit": "2026-11-29T21:47:41Z",
-                "open_issues": 171,
+                "open_issues": 173,
                 "owner": "mpv-android",
                 "repo": "mpv-android",
-                "stars": 3747,
+                "stars": 3752,
                 "topics": [
                   "android-app",
                   "audio",
@@ -525,10 +525,10 @@
                 "language": "Kotlin",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-22T12:37:37Z",
-                "open_issues": 158,
+                "open_issues": 157,
                 "owner": "abdallahmehiz",
                 "repo": "mpvKt",
-                "stars": 1328,
+                "stars": 1329,
                 "topics": [
                   "android",
                   "compose",
@@ -566,11 +566,11 @@
             "id": 141023757,
             "language": "CMake",
             "license": null,
-            "last_commit": "2026-11-11T13:32:42Z",
-            "open_issues": 72,
+            "last_commit": "2026-12-02T09:27:01Z",
+            "open_issues": 71,
             "owner": "shinchiro",
             "repo": "mpv-winbuild-cmake",
-            "stars": 1921,
+            "stars": 1925,
             "topics": []
           },
           "first_seen": "2026-08-29T00:41:37.793Z"
@@ -587,7 +587,7 @@
             "id": 412382551,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-30T12:45:14Z",
+            "last_commit": "2026-12-01T12:52:06Z",
             "open_issues": 0,
             "owner": "zhongfly",
             "repo": "mpv-winbuild",
@@ -618,7 +618,7 @@
             "open_issues": 78,
             "owner": "mpv-easy",
             "repo": "mpv-easy",
-            "stars": 147,
+            "stars": 148,
             "topics": [
               "mpv",
               "mpv-script",
@@ -660,7 +660,7 @@
             "id": 688005300,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-30T11:48:46Z",
+            "last_commit": "2026-12-02T11:43:19Z",
             "open_issues": 3,
             "owner": "Andarwinux",
             "repo": "mpv-winbuild",
@@ -702,10 +702,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-29T11:58:55Z",
-            "open_issues": 1207,
+            "open_issues": 1213,
             "owner": "mpv-player",
             "repo": "mpv",
-            "stars": 38380,
+            "stars": 38403,
             "topics": [
               "audio",
               "c",
@@ -731,10 +731,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-29T11:58:55Z",
-            "open_issues": 1207,
+            "open_issues": 1213,
             "owner": "mpv-player",
             "repo": "mpv",
-            "stars": 38380,
+            "stars": 38403,
             "topics": [
               "audio",
               "c",
@@ -768,10 +768,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -800,7 +800,7 @@
                 "open_issues": 33,
                 "owner": "tomasklaen",
                 "repo": "uosc",
-                "stars": 3540,
+                "stars": 3542,
                 "topics": [
                   "mpv",
                   "mpv-script"
@@ -824,7 +824,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -850,7 +850,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -876,7 +876,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -952,7 +952,7 @@
                 "id": 480754281,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-30T07:43:26Z",
+                "last_commit": "2026-12-02T07:16:48Z",
                 "open_issues": 0,
                 "owner": "gmt4",
                 "repo": "mpvc",
@@ -1093,10 +1093,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -1122,10 +1122,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -1151,10 +1151,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -1183,7 +1183,7 @@
                 "open_issues": 1,
                 "owner": "422658476",
                 "repo": "MPV-EASY-Player",
-                "stars": 1459,
+                "stars": 1461,
                 "topics": [
                   "audio-player",
                   "ffmpeg",
@@ -1225,7 +1225,7 @@
                 "open_issues": 30,
                 "owner": "Samillion",
                 "repo": "ModernZ",
-                "stars": 1389,
+                "stars": 1391,
                 "topics": [
                   "mpv",
                   "mpv-osc",
@@ -1250,7 +1250,7 @@
                 "open_issues": 57,
                 "owner": "Eisa01",
                 "repo": "mpv-scripts",
-                "stars": 850,
+                "stars": 851,
                 "topics": [
                   "clipboard",
                   "lua",
@@ -1276,7 +1276,7 @@
                 "open_issues": 57,
                 "owner": "Eisa01",
                 "repo": "mpv-scripts",
-                "stars": 850,
+                "stars": 851,
                 "topics": [
                   "clipboard",
                   "lua",
@@ -1302,7 +1302,7 @@
                 "open_issues": 57,
                 "owner": "Eisa01",
                 "repo": "mpv-scripts",
-                "stars": 850,
+                "stars": 851,
                 "topics": [
                   "clipboard",
                   "lua",
@@ -1328,7 +1328,7 @@
                 "open_issues": 57,
                 "owner": "Eisa01",
                 "repo": "mpv-scripts",
-                "stars": 850,
+                "stars": 851,
                 "topics": [
                   "clipboard",
                   "lua",
@@ -1354,7 +1354,7 @@
                 "open_issues": 57,
                 "owner": "Eisa01",
                 "repo": "mpv-scripts",
-                "stars": 850,
+                "stars": 851,
                 "topics": [
                   "clipboard",
                   "lua",
@@ -1463,7 +1463,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -1489,7 +1489,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -1515,7 +1515,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -1541,7 +1541,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -1567,7 +1567,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -1593,7 +1593,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -1619,7 +1619,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -2206,7 +2206,7 @@
                 "open_issues": 4,
                 "owner": "po5",
                 "repo": "chapterskip",
-                "stars": 53,
+                "stars": 54,
                 "topics": [
                   "mpv",
                   "mpv-script"
@@ -2591,7 +2591,7 @@
                 "open_issues": 3,
                 "owner": "zenwarr",
                 "repo": "mpv-config",
-                "stars": 34,
+                "stars": 35,
                 "topics": [
                   "mpv",
                   "mpv-script"
@@ -3491,7 +3491,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -3517,7 +3517,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -3879,7 +3879,7 @@
                 "open_issues": 33,
                 "owner": "tomasklaen",
                 "repo": "uosc",
-                "stars": 3540,
+                "stars": 3542,
                 "topics": [
                   "mpv",
                   "mpv-script"
@@ -3903,7 +3903,7 @@
                 "open_issues": 1,
                 "owner": "422658476",
                 "repo": "MPV-EASY-Player",
-                "stars": 1459,
+                "stars": 1461,
                 "topics": [
                   "audio-player",
                   "ffmpeg",
@@ -3945,7 +3945,7 @@
                 "open_issues": 1,
                 "owner": "422658476",
                 "repo": "MPV-EASY-Player",
-                "stars": 1459,
+                "stars": 1461,
                 "topics": [
                   "audio-player",
                   "ffmpeg",
@@ -3987,7 +3987,7 @@
                 "open_issues": 30,
                 "owner": "Samillion",
                 "repo": "ModernZ",
-                "stars": 1389,
+                "stars": 1391,
                 "topics": [
                   "mpv",
                   "mpv-osc",
@@ -4012,7 +4012,7 @@
                 "open_issues": 20,
                 "owner": "cyl0",
                 "repo": "ModernX",
-                "stars": 774,
+                "stars": 775,
                 "topics": [
                   "mpv"
                 ]
@@ -4494,7 +4494,7 @@
                 "open_issues": 4,
                 "owner": "CogentRedTester",
                 "repo": "mpv-scripts",
-                "stars": 305,
+                "stars": 306,
                 "topics": [
                   "commands",
                   "cycle",
@@ -4532,7 +4532,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -4579,7 +4579,7 @@
                 "open_issues": 0,
                 "owner": "natural-harmonia-gropius",
                 "repo": "input-event",
-                "stars": 98,
+                "stars": 99,
                 "topics": [
                   "keyevent",
                   "mpv",
@@ -4786,7 +4786,7 @@
                 "open_issues": 1,
                 "owner": "ento",
                 "repo": "mpv-cheatsheet",
-                "stars": 61,
+                "stars": 62,
                 "topics": [
                   "mpv-script"
                 ]
@@ -4860,7 +4860,7 @@
                 "open_issues": 3,
                 "owner": "zenwarr",
                 "repo": "mpv-config",
-                "stars": 34,
+                "stars": 35,
                 "topics": [
                   "mpv",
                   "mpv-script"
@@ -5307,7 +5307,7 @@
                 "open_issues": 2,
                 "owner": "CogentRedTester",
                 "repo": "mpv-sub-select",
-                "stars": 136,
+                "stars": 137,
                 "topics": [
                   "language-codes",
                   "mpv-player",
@@ -5684,7 +5684,7 @@
                 "open_issues": 3,
                 "owner": "zenwarr",
                 "repo": "mpv-config",
-                "stars": 34,
+                "stars": 35,
                 "topics": [
                   "mpv",
                   "mpv-script"
@@ -5708,7 +5708,7 @@
                 "open_issues": 3,
                 "owner": "zenwarr",
                 "repo": "mpv-config",
-                "stars": 34,
+                "stars": 35,
                 "topics": [
                   "mpv",
                   "mpv-script"
@@ -5732,7 +5732,7 @@
                 "open_issues": 3,
                 "owner": "zenwarr",
                 "repo": "mpv-config",
-                "stars": 34,
+                "stars": 35,
                 "topics": [
                   "mpv",
                   "mpv-script"
@@ -6603,10 +6603,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -6635,7 +6635,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -6928,7 +6928,7 @@
                 "open_issues": 0,
                 "owner": "70sh1",
                 "repo": "mpv-switch-both-audio",
-                "stars": 2,
+                "stars": 3,
                 "topics": [
                   "audio",
                   "mpv",
@@ -6987,7 +6987,7 @@
                 "open_issues": 4,
                 "owner": "CogentRedTester",
                 "repo": "mpv-scripts",
-                "stars": 305,
+                "stars": 306,
                 "topics": [
                   "commands",
                   "cycle",
@@ -7458,6 +7458,33 @@
             },
             {
               "node_type": "item",
+              "title": "last.fm scrobbler",
+              "description": "Sends the information about playing tracks to last.fm, see http://www.last.fm/help/faq?category=99 for more info.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "An over-engineered last.fm scrobbler for mpv player",
+                "homepage": null,
+                "id": 890636016,
+                "language": "Lua",
+                "license": "MIT",
+                "last_commit": "2026-09-04T12:16:07Z",
+                "open_issues": 1,
+                "owner": "leaveret",
+                "repo": "mpv_scrobbler",
+                "stars": 13,
+                "topics": [
+                  "lastfm",
+                  "lua",
+                  "mpv",
+                  "mpv-script",
+                  "scrobbler"
+                ]
+              },
+              "first_seen": "2026-08-29T00:41:37.793Z"
+            },
+            {
+              "node_type": "item",
               "title": "confluence",
               "description": "Open magnet links using confluence HTTP service. Recommended to use modified script for TorrServer instead.",
               "children": [],
@@ -7474,33 +7501,6 @@
                 "repo": "mpv-confluence",
                 "stars": 12,
                 "topics": []
-              },
-              "first_seen": "2026-08-29T00:41:37.793Z"
-            },
-            {
-              "node_type": "item",
-              "title": "last.fm scrobbler",
-              "description": "Sends the information about playing tracks to last.fm, see http://www.last.fm/help/faq?category=99 for more info.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "An over-engineered last.fm scrobbler for mpv player",
-                "homepage": null,
-                "id": 890636016,
-                "language": "Lua",
-                "license": "MIT",
-                "last_commit": "2026-09-04T12:16:07Z",
-                "open_issues": 1,
-                "owner": "leaveret",
-                "repo": "mpv_scrobbler",
-                "stars": 12,
-                "topics": [
-                  "lastfm",
-                  "lua",
-                  "mpv",
-                  "mpv-script",
-                  "scrobbler"
-                ]
               },
               "first_seen": "2026-08-29T00:41:37.793Z"
             },
@@ -7679,10 +7679,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -7708,10 +7708,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -7737,10 +7737,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -7769,7 +7769,7 @@
                 "open_issues": 1,
                 "owner": "422658476",
                 "repo": "MPV-EASY-Player",
-                "stars": 1459,
+                "stars": 1461,
                 "topics": [
                   "audio-player",
                   "ffmpeg",
@@ -8004,10 +8004,10 @@
                 "language": "Lua",
                 "license": "MIT",
                 "last_commit": "2026-10-18T15:45:56Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "kasper93",
                 "repo": "mpv360",
-                "stars": 88,
+                "stars": 89,
                 "topics": [
                   "180-video",
                   "360-photo",
@@ -8603,7 +8603,7 @@
                 "open_issues": 57,
                 "owner": "po5",
                 "repo": "thumbfast",
-                "stars": 1778,
+                "stars": 1780,
                 "topics": [
                   "mpv",
                   "mpv-script",
@@ -8681,7 +8681,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -9104,7 +9104,7 @@
                 "open_issues": 7,
                 "owner": "Ajatt-Tools",
                 "repo": "videoclip",
-                "stars": 209,
+                "stars": 208,
                 "topics": [
                   "addon",
                   "ajatt",
@@ -9720,7 +9720,7 @@
                 "open_issues": 3,
                 "owner": "zenwarr",
                 "repo": "mpv-config",
-                "stars": 34,
+                "stars": 35,
                 "topics": [
                   "mpv",
                   "mpv-script"
@@ -9943,10 +9943,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -9972,10 +9972,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -10001,10 +10001,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T11:58:55Z",
-                "open_issues": 1207,
+                "open_issues": 1213,
                 "owner": "mpv-player",
                 "repo": "mpv",
-                "stars": 38380,
+                "stars": 38403,
                 "topics": [
                   "audio",
                   "c",
@@ -10033,7 +10033,7 @@
                 "open_issues": 1,
                 "owner": "422658476",
                 "repo": "MPV-EASY-Player",
-                "stars": 1459,
+                "stars": 1461,
                 "topics": [
                   "audio-player",
                   "ffmpeg",
@@ -10075,7 +10075,7 @@
                 "open_issues": 57,
                 "owner": "Eisa01",
                 "repo": "mpv-scripts",
-                "stars": 850,
+                "stars": 851,
                 "topics": [
                   "clipboard",
                   "lua",
@@ -10101,7 +10101,7 @@
                 "open_issues": 57,
                 "owner": "Eisa01",
                 "repo": "mpv-scripts",
-                "stars": 850,
+                "stars": 851,
                 "topics": [
                   "clipboard",
                   "lua",
@@ -10211,7 +10211,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -10237,7 +10237,7 @@
                 "open_issues": 9,
                 "owner": "stax76",
                 "repo": "mpv-scripts",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "lua",
                   "media-info",
@@ -10468,7 +10468,7 @@
                 "id": 848430012,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T13:04:21Z",
+                "last_commit": "2026-12-01T10:29:02Z",
                 "open_issues": 0,
                 "owner": "AzuredBlue",
                 "repo": "mpv-anilist-updater",
@@ -10701,7 +10701,7 @@
               "description": "Copy to clipboard the filename or URL, full filename path, current video time, current displayed subtitle text, video duration/metadata.",
               "children": [],
               "repo_info": {
-                "archived": true,
+                "archived": false,
                 "description": "Copy to clipboard the filename, full filename path, relative filename path, current video time, current displayed subtitle text, video duration/metadata.",
                 "homepage": null,
                 "id": 551606568,
@@ -11471,8 +11471,8 @@
             "id": 233280265,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T20:05:35Z",
-            "open_issues": 226,
+            "last_commit": "2026-12-02T00:12:42Z",
+            "open_issues": 229,
             "owner": "jellyfin",
             "repo": "jellyfin-mpv-shim",
             "stars": 2635,
@@ -11744,7 +11744,7 @@
             "open_issues": 6,
             "owner": "dyphire",
             "repo": "mpv-config",
-            "stars": 1962,
+            "stars": 1964,
             "topics": [
               "glsl",
               "lua",
@@ -11839,7 +11839,7 @@
             "open_issues": 0,
             "owner": "natural-harmonia-gropius",
             "repo": "mpv-config",
-            "stars": 107,
+            "stars": 108,
             "topics": [
               "mpv",
               "mpv-config"
@@ -11884,7 +11884,7 @@
             "open_issues": 3,
             "owner": "zenwarr",
             "repo": "mpv-config",
-            "stars": 34,
+            "stars": 35,
             "topics": [
               "mpv",
               "mpv-script"
@@ -12003,7 +12003,7 @@
             "id": 201316494,
             "language": "Vim Script",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-28T15:01:13Z",
+            "last_commit": "2026-12-02T11:07:12Z",
             "open_issues": 1,
             "owner": "Awan",
             "repo": "cfg",
@@ -12118,7 +12118,7 @@
             "open_issues": 119,
             "owner": "bloc97",
             "repo": "Anime4K",
-            "stars": 21706,
+            "stars": 21710,
             "topics": [
               "anime",
               "anime-upscaling",
@@ -12153,7 +12153,7 @@
             "open_issues": 0,
             "owner": "igv",
             "repo": "FSRCNN-TensorFlow",
-            "stars": 511,
+            "stars": 512,
             "topics": []
           },
           "first_seen": "2026-08-29T00:41:37.793Z"
@@ -12201,7 +12201,7 @@
             "open_issues": 2,
             "owner": "Artoriuz",
             "repo": "ArtCNN",
-            "stars": 398,
+            "stars": 400,
             "topics": []
           },
           "first_seen": "2026-08-29T00:41:37.793Z"
@@ -12222,7 +12222,7 @@
             "open_issues": 4,
             "owner": "Sirosky",
             "repo": "Upscale-Hub",
-            "stars": 369,
+            "stars": 370,
             "topics": []
           },
           "first_seen": "2026-08-29T00:41:37.793Z"
@@ -12243,7 +12243,7 @@
             "open_issues": 4,
             "owner": "Sirosky",
             "repo": "Upscale-Hub",
-            "stars": 369,
+            "stars": 370,
             "topics": []
           },
           "first_seen": "2026-08-29T00:41:37.793Z"
@@ -12699,10 +12699,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-29T11:58:55Z",
-            "open_issues": 1207,
+            "open_issues": 1213,
             "owner": "mpv-player",
             "repo": "mpv",
-            "stars": 38380,
+            "stars": 38403,
             "topics": [
               "audio",
               "c",
@@ -12727,8 +12727,8 @@
             "id": 7715820,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T12:12:45Z",
-            "open_issues": 120,
+            "last_commit": "2026-12-01T18:08:03Z",
+            "open_issues": 119,
             "owner": "davatorium",
             "repo": "rofi",
             "stars": 16576,
@@ -12758,11 +12758,11 @@
             "id": 257526212,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-30T22:44:05Z",
-            "open_issues": 344,
+            "last_commit": "2026-12-02T10:32:29Z",
+            "open_issues": 345,
             "owner": "Flow-Launcher",
             "repo": "Flow.Launcher",
-            "stars": 16142,
+            "stars": 16148,
             "topics": [
               "alfred",
               "application-launcher",
@@ -12803,7 +12803,7 @@
             "open_issues": 22,
             "owner": "ikas-mc",
             "repo": "ContextMenuForWindows11",
-            "stars": 2950,
+            "stars": 2951,
             "topics": [
               "context-menu",
               "uwp",
@@ -13033,10 +13033,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-29T11:58:55Z",
-            "open_issues": 1207,
+            "open_issues": 1213,
             "owner": "mpv-player",
             "repo": "mpv",
-            "stars": 38380,
+            "stars": 38403,
             "topics": [
               "audio",
               "c",
@@ -13065,7 +13065,7 @@
             "open_issues": 155,
             "owner": "mpvnet-player",
             "repo": "mpv.net",
-            "stars": 5596,
+            "stars": 5601,
             "topics": [
               "audio-player",
               "command-line",
@@ -13102,8 +13102,8 @@
             "id": 13179939,
             "language": "Shell",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T16:34:52Z",
-            "open_issues": 195,
+            "last_commit": "2026-12-01T14:28:42Z",
+            "open_issues": 198,
             "owner": "m-ab-s",
             "repo": "media-autobuild_suite",
             "stars": 1831,
@@ -13275,7 +13275,7 @@
             "open_issues": 78,
             "owner": "mpv-easy",
             "repo": "mpv-easy",
-            "stars": 147,
+            "stars": 148,
             "topics": [
               "mpv",
               "mpv-script",
@@ -13427,7 +13427,7 @@
             "open_issues": 28,
             "owner": "ripose-jp",
             "repo": "Memento",
-            "stars": 1518,
+            "stars": 1520,
             "topics": [
               "anki",
               "japanese",
@@ -13453,7 +13453,7 @@
             "language": "JavaScript",
             "license": "GPL-2.0",
             "last_commit": "2026-11-11T21:14:01Z",
-            "open_issues": 48,
+            "open_issues": 47,
             "owner": "eonpatapon",
             "repo": "gnome-shell-extension-caffeine",
             "stars": 811,
@@ -13525,8 +13525,8 @@
             "id": 51008483,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T23:50:01Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-01T21:33:23Z",
+            "open_issues": 3,
             "owner": "mpvqc",
             "repo": "mpvQC",
             "stars": 80,
@@ -13547,7 +13547,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:16:36.408Z",
+    "last_updated": "2026-12-02T14:07:29.690Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome mpv resources.",
@@ -13556,10 +13556,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-02-04T06:50:20Z",
-      "open_issues": 20,
+      "open_issues": 21,
       "owner": "stax76",
       "repo": "awesome-mpv",
-      "stars": 2332,
+      "stars": 2334,
       "topics": [
         "awesome",
         "awesome-list",
